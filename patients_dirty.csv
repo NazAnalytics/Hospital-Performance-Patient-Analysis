@@ -1,0 +1,2001 @@
+patient_id,first_name,last_name,gender,birth_date,state,insurance_type,registration_date
+P100008,Courtney,Rodriguez,female,1995-09-11,Louisiana,Private Insurance,2018-01-01
+P100016,Austin,Macias,M,1991-06-09,me,Medicaid,2018-01-02
+P100021,Robert,Watson,Male,1949-06-23,  Indiana,Medicare,"Jan 02, 2018"
+P100029,David,Dunn,m,"December 16, 1959",Texas,Medicare,2018-01-02
+P100034,Francis,Zimmerman,MALE,1934-12-28,CA,Medicare,2018-01-04
+P100038,Kimberly,O'Connor ,Female,1943-01-07,Tennessee,Medicare,2018-01-05
+P100040,Gerald,Barber,male,1952-12-26,Georgia,Private,
+P100047,John,Suarez,Male,"October 5, 1936",Indiana,Medicare,"Jan 14, 2018"
+P100048,Laura,Ferrell,F,01-Mar-1963,Kansas,Private,2018-01-14
+P100051,Karen,Riley,,1967-02-10,Tennessee,Private,"January 17, 2018"
+P100056,Richard,Martinez,Male,"May 28, 1981",New York,Private,2018-01-18
+P100064,Joyce,kirby,Female,1936-09-14,Idaho,MEDICARE,2018/01/22
+P100072,Richard,Price,Male,1952-12-16,New York,Medicare,23-Jan-2018
+P100077,Timothy,,M,10-Jan-1967,Utah,Medicaid,2018-01-24
+P100081,reginald,lynch,Male,1958-06-06,South Carolina,Medicare,"January 24, 2018"
+P100087,Lois,Richardson,FEMALE,12-Jan-1940,Missouri,private,"Jan 25, 2018"
+P100090,Thomas,Becker,Male,1951-04-12,Washington,Medicare,"Jan 25, 2018"
+P100095,Trevor,Parker,Male,19-Feb-1946,Massachusetts,Medicare,2018/01/26
+P100099,Andrew,Reyes,Male,1984-11-14,CO,Private,2018-01-29
+P100106,Jordan ,Davis,M,"Jan 07, 1979",Iowa,,2018-01-29
+P100108,Keith,Kennedy,Male,1974/03/10,CA,Private,"February 1, 2018"
+P100115,Earl,Morris,Male,"Apr 26, 1944",Texas,,2018-02-03
+P100121,Ronald,Moore,Male,1943-12-22,Virginia,Private ,2018-02-05
+P100123,Courtney,WILEY,Female,1940-09-14,ct,Medicare,2018-02-06
+P100126, Matthew,Harrell,Male,"May 17, 1974",South Carolina,Self-Pay,"Feb 08, 2018"
+P100131,Donald,Fisher,MALE,1939-12-17,Kansas,MEDICAID,09-Feb-2018
+P100138,Jeffrey,Sparks,M,04-Oct-1961,,,2018-02-13
+P100145,Kelsey,Nash,Female,1994-01-06,Wisconsin,,2018-02-13
+P100152,Karen,Richardson,F,1937-12-22,OH,Medicare,2018/02/16
+P100160,Elaine,Howard,Female,1928-11-10,California,Medicare,2018-02-16
+P100166,Anthony,Branch,Male,1962-03-17,GA,Private,2018-02-19
+P100174,Matthew,Mills,Male,1974-12-14,NJ,Private,2018-02-20
+P100176,Jessica,Robbins,Female,"July 28, 1998",California,self-pay,"Feb 20, 2018"
+P100179,Brittany,Ball,Female,1986/08/22,NY,PRIVATE,2018/02/20
+P100182,Karen,Campbell,Female,1963/11/15,New Jersey,private,2018-02-20
+P100187,Frances,Rodgers,F,1942/11/15,Connecticut,MEDICAID,2018-02-21
+P100192,Austin,graham,Male,1930-10-02,California,Medicare,22-Feb-2018
+P100195,Laura,Brown,Female,1957-04-05,New York,Medicare,2018-02-22
+P100199,Richard,Wong, Male,1948/01/11,NY ,MEDICARE,2018-02-23
+P100205,Kevin,Crawford,Male,1956/10/29,OH,Medicare,"Feb 27, 2018"
+P100209,Roger,Fitzgerald,male,1945-09-04,Illinois,Medicare,2018-02-28
+P100211,Martha,Grant,Female,1936-02-01,New Jersey,Medicaid,2018/03/02
+P100213,Eric,Mendez,Male,"Jul 26, 1953",MINNESOTA,,05-Mar-2018
+P100220,Larry,Garrett-Mayo,Male,05-Apr-1977,North Carolina,Medicaid,"Mar 07, 2018"
+P100228,Linda,Webb,Female,1956-09-07,NJ,Medicare,2018-03-08
+P100235,Michael,Ferguson,Male,"Mar 13, 1956",Texas,Medicaid,2018-03-08
+P100240,Andrew,White,Male,1989-09-24,Colorado,private,2018-03-08
+P100244,Brandon,KELLY,Male,"July 22, 1963",Pennsylvania,Private,2018-03-09
+P100247,phyllis,White  ,Female,1948-05-04,New Jersey,Private,2018-03-09
+P100253,Pamela,Simon,Female,1975-11-04,California,Self-Pay,2018-03-12
+P100258,JEANETTE,Love,Female,19-Dec-1957,Vermont,medicare,2018-03-14
+P100263,Elizabeth,Howard,Female,1987-10-30,Ohio,medicaid,2018-03-14
+P100271,Denise,Reed,Female,1967/10/29,FLORIDA,private,2018-03-16
+P100277,Robert,shaw,Male,"Mar 21, 1942",UT ,Medicare,"March 22, 2018"
+P100278,Edward,Rodriguez,Male,-,Texas,Medicare,2018/03/23
+P100282,Jeffrey,Ramos,Male,1954-05-01,UT,Medicare,2018-03-26
+P100283,Herbert,Barnett,Male,1930/12/20,Pennsylvania,Medicare,2018-03-28
+P100284,Linda,Vaughan,Female,1965-02-06,MS,Private,2018-03-28
+P100292,Charles,Garcia, Male,1950/02/24,New York,Medicare,2018/03/28
+P100294,Tammy,Ryan,Female,23-Feb-1944,Arizona,Medicare,2018-04-01
+P100297,Tyler,Harris,Male,"August 22, 1987",California,Private,2018-04-04
+P100304,Imani,CONLEY,f,"August 14, 1991",New Jersey,Medicaid,2018-04-06
+P100306,Brian,McDonald,Male,"Jul 08, 1965",Florida,Private,"Apr 06, 2018"
+P100310,Joshua,kaiser,Male,"Apr 18, 1970",NC,Private,2018-04-08
+P100312,,o'neill,Female,"September 1, 1947",Illinois,Medicare,2018-04-10
+P100318,Dorothy,Lee,Female,1948-12-27,Indiana,Medicare,13-Apr-2018
+P100319,Bruce,Kim,Male,1944/08/22,Texas,Medicare,"Apr 16, 2018"
+P100324,Barbara,Lopez,Female,1945-12-14,NC ,Medicare,16-Apr-2018
+P100326,Joshua,Morris,Male,1989-09-22,Maryland,Private,2018/04/16
+P100334,Constance,Martinez,female,1935-08-28,ca,NULL,2018-04-18
+P100339,George,O'Connor,NaN,"Aug 03, 1935",,Medicaid,2018-04-19
+P100343,Ebony,wallace,Female,1947-07-06,Washington,Medicare,2018-04-19
+P100345,Jordan,McDonald,Male,1992/09/11,Florida,Self-Pay,2018-04-20
+P100352,Donald,Steele,Male,1961-08-23,california,Medicare,2018-04-20
+P100360,Imani,Santos,Female,1984-04-27,PA ,Private,2018-04-21
+P100363,Michelle,Murray,Female,1957-06-25,Texas,medicare,2018-04-21
+P100368,Thuy,Kemp,Female,"November 20, 1995",california,Medicaid,2018-04-23
+P100369,Caitlyn,Padilla,Female,1957-03-12,Texas,MEDICARE,2018-04-25
+P100371,Robert,,Male,1941-08-28,ca,Medicare,"Apr 25, 2018"
+P100376,Jacob,Potts,Male,1993-01-19,washington,Self-Pay,2018-04-26
+P100377,BARBARA,EWING,Female,1936-06-30,ca,Medicare,2018-04-28
+P100383,Kimberly,Wade,Female,1953-01-19,California,Medicare,2018-04-30
+P100384,Margaret,Robinson,Female,1939-11-14,New York,MEDICARE,2018-04-30
+P100390,charles,Gonzales,male,"October 5, 1961",Massachusetts,Medicare,2018-05-02
+P100391,Andre,marshall,M,"October 5, 1956",New York,Medicare,2018-05-03
+P100396,Karen,Johnson,Female,1955/12/09,Kentucky,Medicare,"May 04, 2018"
+P100403,Dana,Ho,female,"Aug 12, 1973",North Carolina,Private,2018-05-06
+P100408,Julie,peterson,Female,1974-05-11,Michigan,PRIVATE,2018-05-07
+P100409,STANLEY,Hess,Male,1936-12-27,IL,Medicare,2018-05-07
+P100410,Shelby,Valencia,Female,"February 6, 1991",MI,private,08-May-2018
+P100414,Robert,Harris, Male,1941-10-04,Texas,Medicare,2018-05-10
+P100421,Linda,Bowers,Female,1977-09-16,  Ohio, Private,10-May-2018
+P100426,Brandon,Campbell,Male,1992-03-23,Tennessee,Medicaid,"May 10, 2018"
+P100434,Sherri,Lewis,N/A,1982-01-27,MA,Private,2018-05-13
+P100435,Hannah, Bright,Female,13-Aug-1987,Oregon,Private,2018-05-14
+P100436,Tyler,Hill,MALE,1988-03-10, Utah,Private,"May 14, 2018"
+P100443,Constance ,Hardy,female,1949/07/20,Arizona,Medicare,"May 15, 2018"
+P100447,Betty,Moore,Female,1945-05-07,texas,Private,2018-05-15
+P100453,Sarah,Mills,F,1961-07-27,New Jersey,Medicare,2018/05/17
+P100456,Curtis,WEBSTER,Male,1973/08/09,California,Medicaid,"May 17, 2018"
+P100459,Michelle,Gillespie,Female,"Aug 14, 1956",North Carolina,Medicare,2018-05-22
+P100459,Michelle,Gillespie,Female,"Aug 14, 1956",North Carolina,Medicare,2018-05-22
+P100465,David,Adams,Male,08-Dec-1970,KY,Self-Pay,"May 24, 2018"
+P100470,Walter,Thompson,Male,1943-09-15,New Hampshire,Medicare ,2018-05-28
+P100473,Gina,Reyes,F,1980-09-26,Florida,Tricare,2018-05-30
+P100481,Emily,Johnson,female,1967-12-19,MO,Medicaid,"May 31, 2018"
+P100488,Emily,Lopez,Female,1997-02-24,Mississippi,Private Insurance,2018-06-01
+P100668,Angela,Sosa,Female,1955-04-17,Alabama,Medicare,2018-08-03
+P100491,Terrence,Martin,Male,"April 21, 1953",Georgia,,2018-06-03
+P100495,Margaret,Garcia,FEMALE,1979/10/21,CA,Self-Pay,2018-06-04
+P100496,Angela,Durham,Female,1953-12-21,MO,MEDICARE,2018-06-04
+P100498,Ruth,Wells,F,1926-04-26,New York,MEDICARE,2018-06-06
+P100503,Grace,Allen,Female,1997-04-17,Florida,Medicaid,2018-06-08
+P100504,Kimberly ,Bray,Female,1955-02-25,tx,Medicare,"June 8, 2018"
+P100510,Nancy,Rivas,Female,1936-05-10,Florida,,2018-06-10
+P100516,Chad,Williams,M,1992-09-26,New York,Private,2018-06-12
+P100519,Mary,Moore,Female,"Jul 09, 1942",Florida,Medicare,13-Jun-2018
+P100522,Michelle,Tucker,Female,1950-10-18,Kentucky,Medicare,N/A
+P100523,Angela,Wheeler,Female,1974/12/06,MISSOURI,Medicaid,2018-06-19
+P100529,Samuel,Martinez,Male,1980-12-02,PA,Private,"June 19, 2018"
+P100534,Paul,Ramirez,MALE,1977-10-27,IA ,private,2018-06-20
+P100535,DANIEL,Moore,N/A,1961/12/28,Nevada,Private,2018/06/21
+P100540,Norman,baird,Male,1947-03-23,Unknown,Medicare,2018-06-22
+P100543,James,  Willis,M,1935-03-28,new york,Medicare,2018-06-23
+P100548,Imani,Miller,Female,1965/03/09,Iowa,NULL,2018-06-24
+P100552,Zachary,Gonzalez,M,"October 1, 1983",Virginia,Medicaid,25-Jun-2018
+P100556,Kyle,Walker,Male,1958-11-05,Texas,Medicare,2018/06/29
+P100558,Gloria,Richards,F,1932-06-27,Oklahoma,Medicare,"Jun 29, 2018"
+P100561,SHARON,Reid,Female,"Feb 19, 1964",RI,Medicaid,29-Jun-2018
+P100568,carmen,Smith,F,1929/07/19,Unknown,Medicare,"Jun 29, 2018"
+P100571,jacob,Johns,Male,"October 11, 1938",ARKANSAS,Private,2018-07-04
+P100579,Levi,Martinez,male,1972-06-10,Maryland, Private,2018-07-05
+P100580,Lori ,Harris,Female,1954-12-23,missouri,Medicare,2018-07-05
+P100583,Tammy,Rice,F,1958-04-02,AZ,Medicare,2018-07-06
+P100590,Jasmine,Brown,Female,"March 27, 1993",South Carolina,Private,"Jul 07, 2018"
+P100593,Stephanie, Patrick,Female,"January 27, 1968",GA,Private,2018-07-08
+P100599,Veronica,Fry,,1977-07-31,Illinois, Private,2018/07/09
+P100603,Beverly,Russell,Female,"Apr 02, 1939",IL,Medicare,"July 12, 2018"
+P100605,NULL,Mitchell,Female,1933-05-01,Texas,private,2018-07-13
+P100612,Courtney,Meadows,Female,"May 26, 1995",Florida,Private,2018-07-16
+P100616,Trevor,Allen,M,1985-10-06,Oklahoma,Private,2018-07-17
+P100619,Carol,Chambers,Female,1961/05/03,CO,Medicare,"July 17, 2018"
+P100626,Alejandra,collins,Female,1983-12-11,California,Private Insurance,2018-07-18
+P100628,Janet,Doyle,Female,19-May-1974,Massachusetts,Medicaid,2018-07-18
+P100631,Patricia,Ortiz,F,"Aug 14, 1947",WA,Private,20-Jul-2018
+P100632,Cynthia,  Perez,Female,1962-03-17,Tennessee,Private,2018-07-20
+P100639,Natasha,Reed,F,1946-05-03,Texas,Medicare,2018/07/21
+P100643,Shirley,Herrera,Female,1945/04/20,NJ ,Medicare,2018/07/22
+P100650,Jessica,Gillespie,Female,1954-04-12,Michigan ,Medicare,2018/07/24
+P100653,George,baldwin,Male,1943-12-04,IN,Medicare,2018-07-29
+P100658,Priya,Cooper,Female,1978-04-18,Minnesota,private,"Jul 30, 2018"
+P100668,Angela,Sosa,Female,1955-04-17,Alabama,Medicare,2018-08-03
+P100664,Larry,Johnson,Male,1976-05-02,West Virginia,Medicaid,2018-07-31
+P100666,Kimberly,Garza,Female,1963-09-06,Massachusetts ,Private,2018-08-01
+P100668,Angela,Sosa,Female,1955-04-17,Alabama,Medicare,2018-08-03
+P100671,MARY,Lopez,Female,1936-01-30,CA,Medicare,2018/08/04
+P100679,Gina,Gomez,Female,1981-04-18,North Carolina, Private,2018-08-08
+P100685,Dennis,Bailey,male,15-May-1954,Florida,Medicare,"Aug 11, 2018"
+P100691,Jessica,MacDonald,Female,"Aug 30, 1998",Wisconsin,Medicare,2018-08-13
+P100695,Lisa,Rios,Female,"February 19, 1956",Illinois,Medicare ,2018/08/15
+P100696,Anthony,Reid,Male,05-Apr-1974,TX ,Private,2018/08/16
+P100698,CONNOR,Moody,Male,1999-09-29,Maine,Self-Pay,16-Aug-2018
+P100701,Barbara,King,Female,1952/08/11,Texas,Medicare,2018-08-16
+P100702,Ernest,Kramer,Male,1952-02-07,Georgia,Medicare,16-Aug-2018
+P100705,Christopher,Lester,Male,1948-11-27,Pennsylvania,Medicare,2018-08-19
+P100708,Donna,Berry,f,1971-11-21,Oklahoma,Self-Pay,"August 20, 2018"
+P100716,Alexis,Sanchez,Female,1947-07-11,Wisconsin,medicare,2018-08-20
+P100718,Victoria,Hughes,Female,"November 3, 1983",WI ,Private,2018-08-23
+P107539,Virginia,bell,Female,04-Feb-1951,FL,Medicare,07-Mar-2025
+P100722,Melanie,Martinez,Female,1949/05/21,New York,Medicare,2018-08-23
+P100729,Patricia,Owens,Female,1945-08-09,Utah,Private,2018-08-24
+P100734,Kiara,Valdez, Female,1983-09-17,NORTH CAROLINA,,2018-08-27
+P100739,Rachel,Sherman,f,1966-11-28,California,Medicare,28-Aug-2018
+P100745,Brenda,  Cooper,F,1958-04-23,COLORADO,,2018-08-28
+P100753,Darryl,Rojas,male,1953/09/04,CA,Medicare,2018-08-28
+P100759,Denise,Young  ,f,1956-02-13,North Dakota,Medicare,"Aug 31, 2018"
+P100766,Samantha,Sawyer,Female,1998-04-08,Minnesota,Medicaid,2018-09-04
+P100768,Darryl,Strickland,Male,1968-05-21,OH,Private,04-Sep-2018
+P100771,ashley,anderson,Female,1985-02-15,Oklahoma,self-pay,2018/09/05
+P104662,Roger  ,Erickson,Male,1949-11-22,Pennsylvania,Medicare,2022/03/29
+P100779,JACOB,Anderson,Male,1962-04-03,Illinois,Medicaid,2018-09-05
+P100781,Andrew,Stevens,Male,1962-01-20,Kentucky,Private,"Sep 06, 2018"
+P100787,David,Lucas,MALE,1981-01-22,Oregon,Medicaid,2018/09/06
+P100792,Joseph,Price,Male,"April 17, 1978",Michigan,Medicaid,2018-09-06
+P100792,Joseph,Price,Male,"April 17, 1978",Michigan,Medicaid,2018-09-06
+P100799,Brian,Wall,Male,1985-09-12,Tennessee,Private,07-Sep-2018
+P100800,Michael,Jones,Male,25-Jul-1966,Maryland,Self Pay,2018-09-09
+P100807,Richard,Kelly,M,1948-04-20,UT,n/a,"Sep 10, 2018"
+P100808,Tanya,Gross,f,"Sep 24, 1950",,Medicare,2018-09-12
+P100811,Randy,Anderson,MALE,1972/11/24,Massachusetts,Private,"Sep 14, 2018"
+P100812,George,YOUNG,M,"May 22, 1943",AZ,Medicare,"September 18, 2018"
+P100815,Kimberly,Gonzalez,Female,1981-02-20,Florida,Private,19-Sep-2018
+P100816,robin,Graham,Female,1965-12-03,California,Self-Pay,2018-09-19
+P100822,Kimberly,Lee,Female,1981-04-18,Oklahoma,Private,2018/09/21
+P100823,RONALD  ,Clark,Male,1938-06-08,Virginia,Medicare,2018/09/28
+P100829,ernest,Boyle,m,1934-07-10,Pennsylvania,Medicare,2018-09-28
+P100831,Jessica,Norman,Female,1963/05/05,Rhode Island,Medicaid,2018/10/02
+P100839,Sarah,Smith,FEMALE,1997-07-06,California,Private,2018-10-02
+P100844,ROBERT,Kerr,Male,1950/05/17,Maine,Private,2018/10/02
+P100847,Scott,WILLIAMS,Male,1954-06-02,TN,Medicaid,2018-10-04
+P100855,Karen,Hill,Female,"July 31, 1973",Arizona,Private,05-Oct-2018
+P100856,Lisa,Carroll,F,1974-02-25,Alabama  ,Private,2018-10-11
+P100858,Deborah,Hamilton,Female,1962-12-03,Illinois,Medicaid,"October 11, 2018"
+P100859,Robert,Rice,male,1997-05-03,MINNESOTA,Private,2018-10-11
+P100862,Rachel,Brown,Female ,1998-09-13,OH,Private,2018-10-12
+P100863,Linda,Cook,Female ,1958-12-02,Florida,Medicare,2018/10/19
+P100865,Liam,Crane,male,21-Oct-1989,wisconsin,Private,2018/10/20
+P100870,Denise,Martin,Female,1971-12-25,California,Private,"Oct 23, 2018"
+P100875,bernice,Miller,Female,1941-09-23,Virginia,Medicare,2018/10/23
+P100877,ryan,Gardner,male,1991-06-25,ca,Medicaid,"Oct 23, 2018"
+P100877,ryan,Gardner,male,1991-06-25,ca,Medicaid,"Oct 23, 2018"
+P100884,Eleanor,Boyle,Female,1948-08-25,California,Medicare,2018-10-25
+P100886,marilyn,Smith,Female,1944-04-20,Texas,n/a,2018-10-25
+P100892,James,STEWART,M,"December 7, 1970",Nebraska,Private,2018-10-25
+P100895,Patricia,Miller,NULL,1937-06-05,Oklahoma,Medicare,2018-10-26
+P100899,Betty,Perez,Female,1952-06-22,Florida,Medicare,"October 26, 2018"
+P100902,Angela,Kim,Female,"June 8, 1953",MARYLAND,Medicare,2018-10-26
+P100907,Billy,Van Dyke,Male,16-Sep-1954,OK,medicaid,2018-10-29
+P100915,Evelyn,WHITE,Female,07-Jun-1948,NJ,Medicare,31-Oct-2018
+P100920,Shirley,Navarro,Female,30-Nov-1952,NY,Medicare,"Nov 01, 2018"
+P100922,Amanda,lopez,N/A,1971-11-23,South Carolina,Tricare,"Nov 02, 2018"
+P100927,Gerald,Adams,Male,1931-03-04,Texas,Medicare,2018-11-12
+P100930,Jessica,Reed,Female,19-Jul-1993,Texas,Private,"Nov 12, 2018"
+P100936,Samantha,Horton,Female,"Oct 27, 1967",Ohio,,2018/11/12
+P100937,Tracy,Crawford,Female,1954-07-13,Arkansas,medicare,2018-11-13
+P100945,Anna,George,Female,1995-07-14,Unknown,Medicaid,2018/11/15
+P100948,Jose,MCKINNEY,male,1987-11-12,new jersey,SELF PAY,"Nov 20, 2018"
+P100953,crystal,Delacruz,Female,1977-10-02,WA,,2018-11-20
+P100958,Gerald ,Ellis,Male,"August 18, 1950",FL,Private ,2018-11-21
+P100959,Brittany,Jones,F,21-May-1955,FL ,Medicare,2018-11-21
+P100962,Maria,Downs,Female,"Nov 30, 1973",,NULL,22-Nov-2018
+P100970,  Kimberly,Winters,Female,1978/01/24,Illinois,private,2018-11-23
+P100977,David,James,Male,1952-10-23,Tennessee,Medicare,2018-11-23
+P100983,JUDITH,Dawson,f,1948-07-04,New York,Medicare ,2018-11-27
+P100987,Richard,Santiago,Male,1983-08-23,Tennessee,Self-Pay,"Nov 27, 2018"
+P100995,Larry,Woods,Male,11-Jul-1962,Oklahoma,Private,2018-11-27
+P100998,Virginia,Tran,F,1971/11/07,Colorado,Medicaid,28-Nov-2018
+P101003,Ximena,Wilson,,26-Sep-1984,North Carolina,Private,2018/11/30
+P101007,Shawn,Martinez,Male,1969-10-23,Oregon, Private,2018-12-03
+P101009,Lisa,Salinas,Female,1976-10-29,North Carolina,Private,2018-12-04
+P101014,Kayla,Martin,Female,28-Dec-1994,UT,Private,06-Dec-2018
+P101017,Mark,Myers,Male,"January 4, 1962",HI ,Private,2018-12-07
+P101023,Patrick,Holland,Male,1958/11/28,nevada,Medicare,2018-12-09
+P101031,angela,n/a,Female,02-Dec-1974,Illinois,Private,2018-12-10
+P101035,CYNTHIA,Park,Female ,1956-03-10,WISCONSIN,Private,2018-12-10
+P101040,SARAH,Thomas,Female,1983-09-06,MD,Private,11-Dec-2018
+P101048,Mark,PEREZ ,male,30-May-1967,Maryland,Medicaid,2018-12-12
+P101049,Jessica,Gordon,Female,2000-02-02,CA,Self-Pay,Unknown
+P101053,Tracy,bentley,Female,1982-04-11,california,Private,2018-12-16
+P101059,Helen,Becker,F,,Connecticut,Medicare,2018-12-17
+P101059,Helen,Becker,F,,Connecticut,Medicare,2018-12-17
+P101062,Kayla,Gonzales,Female,"May 31, 1994",MS,PRIVATE,17-Dec-2018
+P101065,Robert,schultz,MALE,1943-09-10,Missouri,Medicare,2018/12/19
+P101073,Marilyn,King,Female,1951/08/21,New York,,20-Dec-2018
+P101078,Barbara,Torres,Female,1951/02/09,,Medicare,2018/12/21
+P101085,Virginia,DeLuca,F,1928-12-10,CA,Medicare,2018-12-24
+P101088,Susan,Ruiz,Female,"April 29, 1970",Texas,Private,2018-12-31
+P101092,Betty,Lopez,Female,29-Dec-1936,KY,Medicare,"January 3, 2019"
+P101096,James,Woods,Male,19-Jul-1953,Pennsylvania,private,2019-01-04
+P101100,Ryan,Walls,Male,1990-01-24,Ohio,Private,2019/01/09
+P101105,Olivia,Mcneil,Female,"May 25, 2000",CA,Self-Pay,2019-01-10
+P101108,ANGELA,Hooper,N/A,1980-08-28,az,Self-Pay,10-Jan-2019
+P101114,Virginia,D'Angelo,Female,1971-09-26,California,SELF PAY,2019-01-11
+P101122,Timothy,Parker,Male,1989-01-11,Ohio,Private,2019-01-11
+P101122,Timothy,Parker,Male,1989-01-11,Ohio,Private,2019-01-11
+P101123,ALEXANDER,Carroll,Male,16-Jun-1946,GA,Medcare,"Jan 13, 2019"
+P101130,Carrie,Beard,F,1987-09-30,Ohio,Private,2019/01/14
+P101135,Taylor,Baxter,Female,"Aug 31, 1989",Georgia,Medicaid,2019/01/15
+P101139,Brian,Robbins,MALE,1960-04-29,Alabama,Medicare,"Jan 15, 2019"
+P101143,Scott,MCNEIL,Male,28-May-1967,Illinois,Private Insurance,2019-01-16
+P101146,Charles,Mckinney,Male,1947-03-12,Louisiana,Medicare,2019-01-17
+P101151,Lisa,conway,F,12-Sep-1973,Virginia,Medicare,2019-01-17
+P101159,Sonia,Jackson,F,1956-04-19,GA,Medicare,17-Jan-2019
+P101163,Imani,Cain,Female,1991/02/18,Texas,Medicaid,19-Jan-2019
+P101170,Patricia,Whitney,Female,1948-06-06,IL,Medicare,2019-01-21
+P101177,Sheila,Lara,female,1981-04-04,IN,Private,2019-01-22
+P101179,Barbara,Gentry,female,1931-11-17,MI,Private,2019-01-22
+P101181,Theodore,Schmidt,Male,"May 30, 1939",Texas,Medicare,"Jan 23, 2019"
+P101189,Reginald,Jenkins,Male,,TX,MEDICARE,24-Jan-2019
+P101193,Margaret,Lopez, Female,NULL,Kansas,Medicare,2019-01-24
+P101194,Haley,Anderson,Female,1990-12-07,Michigan,Medicaid,2019/01/26
+P101197,Scott,Miller,Male,25-Aug-1980,Connecticut,medicaid,"Jan 26, 2019"
+P101200,Brian,Smith,Male,27-Jan-1964,Colorado,Medicaid,
+P101208,frank,Diaz,M,1942-10-28,Alaska,Private,2019-01-30
+P101214,Luis,Garner,Male,"Aug 07, 1958",South Carolina,Medicare,2019-01-30
+P101221,Lisa,Flowers,Female,1968/10/26,New York,Private,2019-01-31
+P101229,Karen,Moore,Female ,1957-06-19,Virginia,Medicare,2019/02/03
+P101232,Paula,ALVARADO,Female,1965-06-18,California,Medicare,2019-02-04
+P101235,Pamela,Doyle,Female,1968/08/10,New Jersey,Private,04-Feb-2019
+P101241,Megan,Mosley,Female,"August 15, 1956",FL,Medicare,2019-02-05
+P101243,William,Stuart,Male ,1944/05/24,Kentucky,Medicare,2019-02-07
+P101246,Mark ,Nichols,M,1981-11-28,NORTH CAROLINA,Private,2019-02-08
+P101252,Elizabeth,Willis,F,1962-07-18,Arizona,TRICARE,2019-02-14
+P101257,raymond,Larson,Male,1976-10-19,NC,Private,"Feb 14, 2019"
+P101262,Edward,  Norman,M,1952-12-10,Texas,Medicare,2019-02-15
+P101270,Laura,Rice,FEMALE,1980-01-02,New York,Private,2019-02-21
+P101274,Thomas,Collins,male,1949/06/02,Tennessee,Medicare,"Feb 21, 2019"
+P101282,Marilyn,Johnson,F,1956-11-24,California,,2019-02-25
+P101286,MICHELLE,Conley,Female,"Nov 11, 1956",Kentucky,Medicare,2019-02-25
+P101291,Linda,MacDonald,Female,1975-11-23,ohio,Medicaid,2019-02-26
+P101292,Christian,Johnson,Male,1989-11-15,GA,Self-Pay,27-Feb-2019
+P101298,Margaret,Rivera,Female,1944-08-13,California,Medicare,2019-03-05
+P101301,Gabriela,Scott,female,"Dec 26, 1984",Virginia,Self-Pay,07-Mar-2019
+P101308,Cynthia,-,Female,1974-12-08,MS,Private,2019-03-07
+P101313,pamela,Brown,Female,1978-10-21,Florida,,2019-03-08
+P101320,Lisa,Morrison,FEMALE,05-Jun-1969,Massachusetts,Private,2019-03-08
+P101325,Susan,Garcia,Female,"January 28, 1959",California,Medicare,2019-03-12
+P101330,Margaret,LANE,F,"September 23, 1933",California,Medicare ,13-Mar-2019
+P101336,Mike,Jones,Male,1975-12-29,LA,Private,2019-03-13
+P101337,Juan,perry,Male,1954-06-19,Oklahoma,Medicare,N/A
+P101344,Sharon,Clark,Female,1964-07-02,Ohio,Self-Pay,2019-03-14
+P101348,Scott,Wang,M,1962-05-27, Minnesota,Medicaid,2019/03/19
+P101355,Nancy,MacDonald,Female,1937-10-24,Massachusetts,Medicare,"Mar 19, 2019"
+P101359,John,Lopez,Male,"Jul 28, 1930",Maine,Medicare,2019-03-22
+P101361,Denise,Hill,Female,1972-01-08,utah,Private,2019/03/23
+P101364,Renee,Shaw,Female,1976-03-25,California,Self-Pay,2019-03-23
+P101370,Brenda,Horne,Female,05-Apr-1962,Florida,Private,"Mar 24, 2019"
+P101371,Theodore,Ford,Male,1948-05-16,PA,,2019-03-25
+P101372,Andrew,Bradford,Male,01-Feb-1986,california,Medicaid,2019-03-26
+P101373,Carol,Mclaughlin,Female,19-Aug-1951,Arkansas,Medicaid,2019-03-26
+P101380,Frank,Norris,Male,1939-09-17,Ohio,,2019-03-26
+P101384,Erik,King,Male,1952-03-10,ohio,Medicare,2019-03-28
+P101386,Jeffrey,RODRIGUEZ,male,1964/12/07,Pennsylvania,Medicaid,"Mar 28, 2019"
+P101388,Albert,Hernandez,Male,1947-01-04,IL,Medicare,29-Mar-2019
+P101396,Nicole,Molina,Female,NULL,illinois,Medicaid,2019-03-29
+P101398,Candace,Wagner, Female,1980-05-29,florida,Private,2019-03-29
+P101401,TAMMY,Espinoza,F,19-Jun-1982,Utah,Private,2019-03-29
+P101405,Thomas,Roberson,Male ,1943-03-06,California,Medicare,2019/03/31
+P101409,Cody,Pittman,male,2001-01-30,Nevada,Self-Pay,"Apr 02, 2019"
+P101410,Ernest,Burgess, Male,"January 18, 1947",Illinois,Medicare,"Apr 03, 2019"
+P101414,ALEXIS,Barker,Female,"November 23, 1988",PA,Private,"April 4, 2019"
+P101418,Margaret,Carr,Female,1941-10-27,Virginia,Medicaid,2019-04-04
+P101422,Christian,Miller,Male,2000/04/01,WASHINGTON,Medicaid,05-Apr-2019
+P101425,REGINA,Dickson,F,1963-12-02,OR,Medicaid,2019/04/08
+P101427,Rosa  ,Hopkins,Female,1944/09/07,MI,Medicare,2019-04-10
+P101435,Helen,Jackson,Female,1952-01-17,texas,Medicare,"Apr 11, 2019"
+P101436,SAMUEL,Lewis,Male,1990-01-09,NaN, Private,"Apr 11, 2019"
+P108190,Judith,Owens,Female,"Jul 21, 1951",CA,N/A,2026-01-26
+P101439,Mary,Rodriguez,FEMALE,1945-10-30,ARKANSAS,Medicare,11-Apr-2019
+P101447,Randy,Smith,Male,1967-02-23,California,Private,2019-04-12
+P101452, Timothy,Brown,Male,N/A,Arkansas,Private,2019-04-12
+P101455,KIMBERLY,Gomez,Female,1954-07-07,West Virginia,Medicare,2019-04-12
+P101461,Tammy,Erickson,FEMALE,"Nov 29, 1961",Florida,Medicare,16-Apr-2019
+P101469,Carol,Salazar,Female,"February 21, 1932",Oklahoma,Private,20-Apr-2019
+P101473,Sarah,Houston,Female ,18-Jul-1972,Florida,MEDICAID,2019-04-21
+P101481,Jose,Lopez,Male,1935-04-21,UT,Self-Pay,2019-04-22
+P101483,Yolanda,Martin,Female,1949-05-19,California,tricare,2019-04-23
+P101486,Fred,Johnson,,1946-09-21,Texas,Medicare,25-Apr-2019
+P101490,PAULA,Jones,female,1972-10-05,NJ,Medicaid ,2019-04-25
+P101498,Joseph,Taylor,Male,1970-02-07,North Carolina,Private,2019-04-26
+P101502,Cody,GONZALEZ,Male,1987-10-07,Illinois,Private,2019/04/30
+P101503,Steven,li,Male,1969-09-13,wa,Private,2019-05-01
+P101507,Lois,Woods,Female,1956-09-19,Washington,Medicare,2019-05-01
+P101513,Scott,Campbell-Munoz,Male,"Nov 24, 1994",Utah,MEDICAID,2019-05-03
+P101521,Christine,Dougherty,Female,"May 13, 1997",North Carolina,Private,2019-05-03
+P101524,Jeffrey,Suarez,Male,"April 8, 1982",Washington,Private,"May 3, 2019"
+P101526,Kenneth,Waller,male,1941-09-09,CO,Medicare,2019-05-03
+P101527,Brianna,Bowman,F,1964-04-23,Indiana, Private,"May 4, 2019"
+P101530,RACHEL,Allen,Female,1985-12-19,Washington,Medicare,2019-05-06
+P101537,Dorothy,NULL,Female,1942-10-29,California  ,Medicare,2019-05-09
+P101544,  Robert,Mitchell,male,"Apr 19, 1941",New York,Medicare,2019-05-10
+P101545,Daniel,O'Connor,Male,1985-07-22,Virginia,Private,12-May-2019
+P101549,Shirley,Rivera,Female,1944-04-26,NC,Medicare,2019-05-13
+P101554,Tammy,Jones,F,1957-08-11,Pennsylvania,medicare,2019-05-14
+P101562,Susan,SIMON,Female,"May 14, 1968",Michigan,Private,"May 16, 2019"
+P101566,Keith,Shea  ,Male,1976-07-29,West Virginia,Private,2019-05-21
+P101573,Edward,johnson,Male,"November 29, 1945",Illinois,Medicare,2019-05-22
+P101580,Jeffrey,Hernandez,Male,1981-08-05,CA,Private,2019/05/22
+P101584,Susan,Francis,Female,1972/12/08,Minnesota, Private,"May 24, 2019"
+P101588,Francis,Fox,Male,1942/06/21,Pennsylvania,Medicare,2019-05-25
+P101596,Sandra,ewing,Female,1948-04-12,IL,Private,2019-05-26
+P101599,Russell,Patrick,Male,1949/06/29,Illinois,Medicare,26-May-2019
+P101607,Angela,Collins,Female ,1972-01-08,Ohio,PRIVATE,2019-05-27
+P101611,Jeffrey,Howard,Male,1966/07/24,Texas,Private,N/A
+P101616,Jonathan,MERCADO,Male,"September 15, 1956",Maryland,MEDICARE,2019-05-31
+P101621,Russell,Scott-Vincent,Male,1978-09-13,illinois,Private Insurance,2019-06-03
+P101622,Gary,mcdonald,Male,1977-01-30,New Jersey,Private Insurance,2019-06-04
+P101623,Ximena,Ford,Female,1994-11-27,New York,N/A,2019-06-05
+P101631,Denise,PORTER,Female,1978-09-07,california,Medicaid,"June 5, 2019"
+P105870,Amanda,Anderson,Female,"Sep 14, 2000",Illinois,Medicaid,"May 23, 2023"
+P101637,Paul,Foster,male,1948-10-16,California,Private Insurance,06-Jun-2019
+P101639,NULL,Fox,Female,"October 6, 1972",New Mexico,Private,2019-06-09
+P101645,Madison,lewis,Female,1998/03/05,michigan,Self-Pay,2019-06-10
+P101653,Darryl,Gomez,Male,"Aug 18, 1977",id,N/A,2019-06-14
+P101659,Lauren,Perez,Female,1964-11-18,MI,Private,2019/06/14
+P101667,James,Lloyd,Male,1940-01-02,tn,Medicare,14-Jun-2019
+P101673,Tyler,Cardenas,Male,1991-03-27,Illinois  ,Medicaid,2019-06-17
+P101678,Kevin,Glenn,Male,n/a,OH,Private,19-Jun-2019
+P101679,Shawn,Miller,Male,31-Jul-1963,FL ,Medicaid,2019-06-21
+P101682,George,Miller,M,1952-04-30,Virginia,Medicare,2019-06-27
+P101686,Walter,Keith,Male,1950-06-17,Nevada,Medicare,2019-06-28
+P101689,Henry,Rogers,MALE,1940-09-27,Minnesota,Medicare,2019-06-29
+P101691,linda,Martinez, Female,1927-03-18,Michigan,Medicare,"June 30, 2019"
+P101697,Paul,Mclaughlin,Male,1939-02-22,Pennsylvania,Medicare,2019-07-01
+P101700,Curtis,  Ortega,m,1964-04-22,South Carolina,Private,"Jul 01, 2019"
+P101706,Robin,Edwards,FEMALE,1989-11-23,CA ,Private,"July 2, 2019"
+P101714,Tammy,Miller,F,1972-01-14,Georgia,Private,2019-07-04
+P101718,Beverly,Phillips,female,1942-10-11,Unknown,Private,"July 4, 2019"
+P101724,Chad,Cohen,Male,"Jul 13, 1963",MO,N/A,2019-07-05
+P101731,Jeffrey,Baird,male,1973-11-28,OR,Private,2019-07-11
+P101734,Liam,Morton,male,1985-01-07,California,private,2019-07-17
+P101738,Leroy,Reyes,Male,1951-09-02,Washington,,2019/07/17
+P101740,Gloria,Lopez,FEMALE,16-Aug-1948,Michigan,Medicare,2019-07-18
+P101744,Joy,Williams,F,25-Oct-1950,TX,Medicare,2019/07/19
+P101749,Emily,Page,Female,1987-08-20,IL,Private,24-Jul-2019
+P101752,Ruth,,Female,1945-07-20,New York,Medicare,25-Jul-2019
+P101759,Matthew,Mueller,M,1966-05-12,texas,Private,2019-07-26
+P101762,Keith,Davis,MALE,1978/10/29,Pennsylvania,Private Insurance,"July 26, 2019"
+P101770,regina,henry,Female,1978-04-06,Missouri,Medicaid,2019-07-27
+P101773,Richard,Carrillo,Male,1979-11-29,North Dakota,Medicaid,"Jul 29, 2019"
+P101777,CYNTHIA,Lyons,Female,1982-04-20,new jersey,Private,2019-08-04
+P101780,Tammy,Kelley,F,1970-07-26,OH,Private,2019-08-05
+P101784,Harold,Thompson,N/A,1932-07-31,Tennessee,Medicare,"August 8, 2019"
+P101792,James,Beasley,Male,1951-09-03,Texas,medicare,2019-08-09
+P101795,Elijah,O'Connor,Male,"May 23, 1992",Pennsylvania,Self Pay,2019-08-11
+P101802,Stephen,Ford,Male,1960-05-19,South Carolina,Medicare,2019-08-11
+P101809,Angela,Anderson,Female,1976-08-23,NJ,Private,2019-08-12
+P101815,Betty,Johnson,N/A,1945/04/25,NJ,,"Aug 14, 2019"
+P101816,Wendy,Patel,FEMALE,"July 23, 1937",California,Private,"August 15, 2019"
+P101817,Teresa,Johnson,Female,1981-02-09,Arizona,PRIVATE,2019-08-15
+P101825,JAMES, Smith,MALE,,Florida,Medicare,2019/08/16
+P101826,Kiara,Stewart,Female,1987-10-14,FL,Medicaid,2019-08-16
+P101833,Marisa,Schneider,Female,1985-09-27,PA, Private,2019-08-17
+P101835,George,Leon,Male,1949/03/21,Pennsylvania,Medicare,"Aug 20, 2019"
+P101838,Lisa,Martinez,female,11-Feb-1952,michigan,Medicare,"August 22, 2019"
+P101845,Darryl,Walton,M,1977-03-04,CA,Private,2019/08/23
+P101849,Russell,Davis,Male,"Nov 27, 1968",Tennessee,Private,2019-08-24
+P101851,eric,frank,Male,1962-09-18,California,Private,2019/08/27
+P101855,Todd,Walton,Male,1976-01-18,Mississippi,Private,"August 29, 2019"
+P101863,Jeffrey,Wilson,male,"Mar 12, 1967",ak,Medicaid,2019/08/29
+P101867,DYLAN,Aguirre  ,Male,"April 16, 1986",CT,Tricare,"Sep 01, 2019"
+P101872,Wendy,D'ANGELO,Female,1984-11-20,TX,Self-Pay,2019-09-03
+P101879,Leticia,St. John,Female,1962-08-20,Washington,medicaid,04-Sep-2019
+P101885,Nancy,Hopkins,Female,1952-06-16,North Dakota,Medicare,06-Sep-2019
+P101886,linda,Lane,Female ,1967-11-19,Florida,Private,2019-09-09
+P101887,ERIC,Munoz,,1961-04-26,MD,Medicare,2019/09/11
+P101893,Kristin,Johnson,Female,1972/09/15,CA ,Private,2019-09-12
+P101898,Alexis ,Downs,female,1983-12-20,Ohio,Private,2019-09-13
+P101903,Tyler,Meza,Male,"Sep 07, 1987",TX,Medicaid,2019-09-14
+P101909,Heather,Guerra,Female,"Aug 20, 1956",Kentucky,MEDICARE,"Sep 17, 2019"
+P101917,Barbara,Young,F,"Dec 16, 1942",Arizona,Medicare,18-Sep-2019
+P101920,Curtis,Rodriguez,M,"Jan 06, 1967",Arizona,,
+P101923,Kathryn,Diaz,Female,1943-06-07,  Kentucky,Medicare,2019-09-18
+P101928,Benjamin,Clark,M,26-Jan-1971,Alabama,,2019-09-19
+P101936,Denise,O'Neill,female,1958-06-20,MO,medicaid,2019-09-19
+P101941,Brandon,Hernandez,male,03-Aug-1986,Washington,Private,2019-09-19
+P101944,David,BROWN,M,29-Mar-1958,Utah,Private,"Sep 20, 2019"
+P105387,Deborah,Holland,female,"May 1, 2004",Pennsylvania,Medicaid,2022/12/08
+P101952,Gregory,Weiss,Male,1965-05-12,Maryland,Private,2019-09-20
+P101956,Marilyn,Rogers,Female,1948-02-23,Michigan,PRIVATE,"Sep 20, 2019"
+P101959,Thomas,Smith,m,1936-06-23,Colorado,Medicare,2019/09/24
+P101962,Joyce,Moore,Female,1948-10-20,Washington,Medicare,2019-09-24
+P101966,Liam,Fields,Male,"May 12, 1966",MI,Tricare,2019-09-24
+P101972,Kelly,Garcia,F,1967-03-31,Illinois,Private,2019-09-26
+P101980,Lauren,Cooper,Female,1962/11/25,WI,Private,26-Sep-2019
+P101987,Heather,Meadows,Female,,Georgia,Private,2019-09-27
+P101994,Shirley,Bailey,Female,1935/09/03,Kansas,Medicare,"October 1, 2019"
+P102002,JULIE,Ryan,FEMALE,"May 28, 1955",Delaware,Medicare,2019-10-02
+P102010,Anjali,Johnson,Female,1994-06-13,CONNECTICUT,medicare,2019-10-03
+P102016,lisa,Jones,Female,1960-06-12,TN,Medicare,2019-10-06
+P102023,Richard,Lopez,male,1951-12-13,Indiana,Medicare,2019-10-16
+P102031,Samuel,Brown,M,1994-08-30,Arizona,PRIVATE,2019-10-17
+P102033,Stephanie,Martinez,Female,1968-03-20,California, Private,2019-10-17
+P102035,Michael,Williams,Male,1965-06-04,Iowa,Private,2019-10-18
+P102043,Luis,Gordon ,Male,1957-07-18,Washington,Medicare,2019/10/21
+P102044,  Mary,Nichols-Fields,Female,1943-06-21,,Medicare,2019/10/21
+P102049,Robert,George-Simmons,M,1931-10-13,Virginia,Medicaid,2019-10-22
+P102053,Grace,Oconnor,Female,1998/12/17,Texas,Medicaid,N/A
+P102057,Michael,Quinn,Male,"Feb 20, 1965",MA,Medicaid,2019/10/24
+P102063,Elijah,Jones,Male,1988-05-07,Texas,Private,2019-10-25
+P102066,Julie,Waters,FEMALE,"October 28, 1952",Texas,Medicare,2019-10-29
+P102073,Amanda,HOLLAND,female,2000-05-25,South Carolina,Medicaid,2019/10/29
+P102077,Leticia,Campos,Female,1981-06-25,California,Tricare,"Oct 30, 2019"
+P102083,Chloe,Wilson,Female ,"October 31, 1992",Kansas,medicaid,2019/10/30
+P102084,Betty,Johnson,Female,1952/06/21,SOUTH CAROLINA,Medicare,2019-11-02
+P102086,Alejandra,Hughes,Female,"June 11, 1990",Illinois,Self-Pay,2019-11-02
+P102093,Ryan,White,Male,1985-09-19,Virginia,MEDICAID,2019-11-07
+P102094,Stephanie,Martinez,female,05-Jun-1967,,Private,2019-11-08
+P102100,Virginia,Compton,Female,1948-05-08,Minnesota,Medicare,2019-11-08
+P102102,Leticia,stephens,F,"January 9, 1958",Washington,Medicare,2019/11/08
+P102106,Gregory,Whitehead,Male,1960-12-11,COLORADO,Medicare,"Nov 08, 2019"
+P102113,Virginia,Smith,,"May 11, 1943",Mississippi,Medicaid,2019-11-11
+P102120,Amy,,female,"January 29, 1957",Tennessee,Medicare,"November 12, 2019"
+P102128,Donald,Lee,male,1965-12-10,North Carolina,Private,"Nov 13, 2019"
+P102131,Steven,Lewis,Male,1959-09-18,Pennsylvania,Medicare,2019-11-14
+P102139,Michael,  Bailey,M,"Sep 20, 1979",Arizona,Private,2019/11/15
+P102143,  Andrea,Singh,Female,1954-11-23,CA,Medicare,2019-11-15
+P102147,Leroy,Bowers,Male,"Sep 29, 1937",NY,Medicare,2019-11-18
+P102150,Luis,Lawson,Male,03-May-1958,Illinois,medicaid,2019/11/19
+P102152,Lori,Gonzalez,Female,1975/03/23,california, Private,20-Nov-2019
+P102160,Melissa,Van Dyke,female,1957-09-25,Utah,Private,2019-11-21
+P102162,Jack,Nielsen,Male,"September 29, 1944",Kansas,Medicare,2019-11-22
+P102166,Steve,crawford,Male,1928-04-18,California,medicare,2019-11-22
+P102174,Shirley,Thomas,F,"April 18, 1941",Florida,Medicare,2019-11-26
+P102182,Alexander,Scott,Male ,"March 7, 1985",FL,Private Insurance,2019-11-26
+P102186,Ruth,Lee,F,"Jan 11, 1943",TX,Medicare,2019-11-28
+P102194,Jonathan,Lyons,M,1996/03/03,Virginia,private,2019/11/29
+P102201,Sonia,Jackson,Female,1953-11-17,Washington,Medicare,"December 3, 2019"
+P102206,Steven,West,Male,23-Feb-1971,AL,Unknown,2019-12-04
+P102208,Victoria,Robinson,FEMALE,1986-11-26,TX,Medicaid,"December 5, 2019"
+P102214,Bruce,Bryant,Male,1957-04-16,MICHIGAN,Medicare,2019-12-08
+P102217,Barbara,Nichols,Female,1948-09-06,Iowa,Private,2019-12-10
+P102220,Douglas,Villa,Male,1974-03-09,Kansas,Private,2019-12-12
+P102224,Larry,Weber,Male,"February 4, 1957",Hawaii,Medicare,2019-12-13
+P102229,Elizabeth,Landry,Female,1998-04-14,California,Private,2019-12-14
+P102235,Raymond,Erickson,Male,1956-10-01,CT,Medicare,2019-12-15
+P102243,James,Brown,Male,1941-11-17,pennsylvania,medicare,2019-12-15
+P102247,Lisa,Robinson,female,"Aug 03, 1970",Pennsylvania,Private,2019-12-16
+P102252,Dorothy,Diaz,female,1946-09-21,Virginia,Medicare,18-Dec-2019
+P102259,Taylor,Mcmahon,Female,1999-02-14,texas,PRIVATE,"Dec 20, 2019"
+P102261,Gregory,Carroll,Male,1989-08-21,New York,MEDICAID,21-Dec-2019
+P102263,Brian,Unknown,Male,1960/04/18,Florida,Medicare,2019-12-23
+P102266,Joan,Hicks,Female,1945-01-29,Pennsylvania,Medicare,2019-12-26
+P102271,Deborah,Williams,female,1961-12-09,california,Medicare,2019-12-27
+P102277,Javier,Smith,,1976-09-09,Florida,Private,"December 28, 2019"
+P106189,Kelly,FUENTES,Female,22-Nov-1980,Illinois,Private,2023-09-19
+P102279,Patrick,Marquez,Male,NULL,Nevada,Medicad,2019-12-29
+P108413,Sarah,Martinez,Female,1983-11-26,CA ,self-pay,2026/05/26
+P102284,Stephen  ,Carpenter,Male,1975-12-29,WV,Private,"Jan 01, 2020"
+P102288,Robert,Kelley,Male,"Aug 31, 1952",New York,Medicare,"January 2, 2020"
+P102296,Ebony,Rodriguez,Female,1995-06-26,Hawaii,n/a,"January 3, 2020"
+P102303,Phyllis,BEASLEY,female,01-Sep-1943,NC ,Medicare,Unknown
+P102304,Betty,Howard,Female,1928-07-28,California,Medicare,2020-01-09
+P102305,Joyce,Anderson,Female,"Jan 02, 1967",Texas,Private,2020-01-10
+P102310,Curtis,Bush,Male,1972-04-19,california,Private,2020-01-13
+P102316,denise,Garcia ,Female,"May 04, 1999",IN,Private,2020-01-14
+P102324,Rebecca,fritz,Female,1934-09-17,NY,Medicare,2020/01/17
+P102329,Laura,Gutierrez,Female,1970-04-29,Indiana,medicaid,2020-01-20
+P102332,REGINA,Francis,f,1979-09-21,NE,Private,2020-01-22
+P102337,Lisa,Liu,Female,1965-06-14,Texas,Self-Pay,"Jan 22, 2020"
+P102339,CLARENCE,mcdaniel,Male,1933-08-31,Florida,Medicare,2020-01-22
+P102344,Rose,Shepard,F,1943-10-08,Iowa,Medicare,
+P102352,Ruth,Jackson,Female,24-Feb-1939,North Carolina,medicare,2020/01/23
+P102355,Steven,Kim,male,1953-08-15,Alabama,Medicaid,2020-01-23
+P102360,Megan,Peterson-Meadows,Female,23-Oct-1994,California,Self-Pay,2020-01-28
+P102363,Joann,MacDonald,Female,1944-04-30,Arizona,Medicare,2020-01-28
+P102371,Martha,Sanchez,F,1933-03-04,Florida,Private,2020-01-28
+P102373,NANCY,Smith,Female,1934-08-20,MO,Medicare ,2020-01-29
+P102381,Marilyn,Krueger,Female,1946-03-02,INDIANA,medicare,2020-01-29
+P102382,Reginald,Smith,MALE,1969-11-05,Florida,Private,29-Jan-2020
+P102388,Sofia,Rosales,Female,"Jan 15, 1960",wi,Medicare ,2020-01-30
+P102392,Michael,Hicks,Male,1959-05-10,Texas,Medicare,2020-02-01
+P102396,Joan,Jones,Female,1946-01-26,Massachusetts,MEDICARE,2020-02-02
+P102401,Jacob,Mays,M,"August 28, 1999",Minnesota,Self-Pay,2020/02/03
+P102406,Ruth,Mays,F,1946/03/26,New Jersey,medicare,2020-02-07
+P102410,Rose,Neal,F,1947-10-21,New York,Medicare,08-Feb-2020
+P102413,Norma,Stewart,Female,1944-04-13,ID,Medicare,2020-02-10
+P102418,Zachary,Baker,Male,"Apr 15, 1966",Illinois,Private,2020-02-11
+P102426,Ashley,Lara,Female,1995-01-22,Connecticut,Private,2020-02-11
+P102430,Samuel,Pruitt,Male,09-Nov-1985,Missouri,Private,2020/02/11
+P102435,Joyce,Wood,Female,1949-08-31,Texas,Self Pay,"February 13, 2020"
+P102439,Beverly,Fields,Female,"Dec 05, 1949",FL,Private,2020-02-13
+P102447,Thomas,Carr,Male,1944/06/20,Minnesota,Private,2020/02/14
+P102455,Karen,CHAVEZ,Female,1972-02-10,Illinois,private,2020-02-14
+P102458,Hung,Haynes,Male,1931-04-11,Tennessee,Medicaid,2020-02-18
+P102463,Nancy,Martin,F,1946-09-24,California,Medicare,2020/02/21
+P102467,Lisa,Smith,f,"Jan 07, 1953",California,Medicaid,2020/02/22
+P102469,Tammie,Marshall,Female,1946/02/24,Oregon,Medicare,2020/02/24
+P102476,Mark,Lopez,Male,1978-10-27,IL,Medicaid,28-Feb-2020
+P102477,Stephen  ,Ellis,Male,1954-04-22,IOWA,Medicare,2020-03-08
+P102484,Patricia,Mitchell,Female,1944-08-04,Illinois,Private,2020-03-10
+P102485,Chloe,Brooks,F,1983/05/20,Ohio,Self-Pay,2020-03-11
+P102490,Leonard,Campbell,Male,1951-05-18,California,,2020-03-12
+P102495,Thomas,Mcclain, Male,1940-05-31,Texas,Medicare,13-Mar-2020
+P102496,Emily,Hess,Female,1961-02-28,California,Medicare,2020-03-15
+P102500,Stephanie,Contreras,Female,1976-04-15,oh,NULL,2020-03-18
+P102501,Thomas,Barrett,Male,1963-03-01,Texas,Private Insurance,2020-03-20
+P102502,Steven,Carter,Male,1971-07-05,MN,Self Pay,2020-03-20
+P102505,Olivia,Brown,Female,1987-12-08,Kentucky,Private,"March 22, 2020"
+P102511,Douglas,Williams,Male,17-Aug-1954,Georgia,Medicare,2020/03/23
+P102519,Justin,Trujillo,Male,1996/03/18,Arizona,Private,
+P102520,Mark,Castro,M,1981-05-03,Pennsylvania,Private,2020/03/30
+P102522,Joseph,Roberts,MALE,1942-08-31,California,Private Insurance,2020/03/31
+P102529,Debra,Conner,Female,1959/05/15,New York,Medicare,2020-04-02
+P102534,Haley,Wilkinson,Female,04-Aug-1984,California,Private,2020-04-06
+P102540,Julie,WILSON,f,1984/11/04,New York,Private,2020-04-09
+P102542,Angela,Wilson,Female,N/A,California,Private Insurance,2020-04-10
+P102550,Ashley,Stokes,Female,1974-10-29,NY,Tricare,2020-04-10
+P102558,,Taylor,Female,1961/08/23,Texas,Medicare,"April 21, 2020"
+P102476,Mark,Lopez,Male,1978-10-27,IL,Medicaid,28-Feb-2020
+P102563,Megan,Robles,Female,28-Dec-1983,Arkansas,medicare,2020/04/22
+P102566,Jonathan,Beck,Male,1992-12-12,GA,Private,2020-04-22
+P102573,Maria,Jennings,FEMALE,1969/05/20,,Private,2020-04-23
+P102580,Walter,smith,male,1938-03-30,Arkansas,Medicare,2020-04-24
+P102581,Joyce,Brewer,FEMALE,"Jun 25, 1941",AZ,Medicare,2020-04-28
+P102587,scott,Scott,M,1972-01-10,Florida,self-pay,2020/04/29
+P102594,Jenna,Smith,Female,1947-02-28,Massachusetts,Medicare,2020-04-30
+P102596,Dorothy,Hoffman,Female,1946-02-12,California,Medicaid,2020-05-01
+P102597,Latonya,Rollins,Female,1970-06-19,West Virginia,Medicaid,2020-05-01
+P102605,Andrew,Byrd,M,"Aug 14, 1988",Texas,Medicaid,2020-05-01
+P102613,Angela,Hansen,Female,23-Jan-1959,Pennsylvania,Tricare,2020-05-03
+P102617,Teresa,Brown,Female,28-Sep-1963,NH,Private,2020-05-04
+P102621,Alexis,Edwards,Female,1990-08-10,Michigan,Medicaid,"May 05, 2020"
+P102622,Nicholas,Taylor,Male,1996-09-23,AR,private,2020-05-10
+P102625,Andrea,White,Female,1967-02-10,New Jersey,medicare,"May 11, 2020"
+P102627,Bernard,Moore,Male,1949-03-29,CA,Medicaid,2020-05-13
+P102631,Cathy,Cohen,Female,1964-03-04,Pennsylvania,Private,2020/05/21
+P102637,Tammy,Cordova,Female,1981-10-15,Oklahoma,Private,2020-05-29
+P102640,Karen,Hutchinson,Female,18-Jan-1981,New Mexico,Private,30-May-2020
+P102644,Evelyn,Keller,Female,1949-02-02,Iowa,Medicare,2020/05/30
+P102651,Eric,Green,M,1965-09-02,Maine,self-pay,2020/06/02
+P102651,Eric,Green,M,1965-09-02,Maine,self-pay,2020/06/02
+P102656,Jorge,Peterson,Male,1979-04-04,Texas,Private Insurance,2020-06-04
+P102661,Victoria,Jennings,Female,05-Nov-1999,Hawaii,n/a,04-Jun-2020
+P102664,Dorothy,Joyce,NULL,1951-03-16,CA,Medicare,"Jun 05, 2020"
+P102672,Larry,Christian,Male,28-Dec-1963,KENTUCKY,Medicaid,2020-06-06
+P102673,Linda,Hernandez,Female,1945/04/04,tx,Medicaid,2020-06-08
+P102675,Jean,Johnson,Female,1946/12/05,FL,Medicare,2020/06/10
+P102683,Priya,Lee,Female,1963-08-03,Florida,Private,2020-06-10
+P102688,John,Porter,male,1950/03/24,ny,TRICARE,13-Jun-2020
+P102693,Yvette,PEREZ,Female,10-Jun-1980,Kentucky,medicaid,Unknown
+P102700,Joshua,Quinn,Male,1967-03-31,Michigan,private,"Jun 16, 2020"
+P102706,Karen,moreno,Female,1954-07-07,,Medicare,2020-06-16
+P102714,Latonya,Wood,female,1947-03-28,South Carolina,PRIVATE,2020/06/17
+P102721,DOROTHY,Harris-Robinson,Female,1948/08/07,AZ,Medicare,2020-06-18
+P102728,Shirley,Livingston,Female,04-Mar-1942,Connecticut,Private ,2020/06/19
+P102730,Jeffery,Carter,Male,1930-05-11,Illinois  ,Medicare,2020-06-19
+P102734,Gregory,Hoffman,Male,1950-07-19,CA,Medicare,2020-06-21
+P102741,Marilyn,Rivera,F,1946-08-06,North Carolina,Medicare,2020-06-21
+P102745,Kenneth,Moore,M,17-Dec-1947,Texas,Medicare,2020/06/23
+P102747,kimberly,O'CONNOR,Female,1969-07-17,California,PRIVATE,2020-06-25
+P102748,Evelyn,Smith,Female,1945-05-13,Connecticut,Medicaid,2020-06-25
+P102756,Linda,Reese,FEMALE,1955-09-02,Louisiana,Medicaid ,30-Jun-2020
+P102761,Pamela,Anthony,Female,1957-12-08,Minnesota,Private,2020-07-01
+P102766,Gabriela,Atkins,female,1979-10-10,New York,Private,2020-07-02
+P102773,Brian,Rodriguez ,Male,1962-05-01,Pennsylvania,TRICARE,2020/07/06
+P102779,Eric,Hurley,Male ,1957-12-19,Texas,Medcare,2020-07-09
+P102780,Marc,Freeman,Male,1963-07-19,ID,Private,2020-07-10
+P102784,Lawrence,Jones,m,"Mar 14, 1942",NULL,Medicare,2020/07/12
+P102785,JESSICA,Barnes,Female,2001-09-20,Idaho,TRICARE,2020-07-15
+P102788,Cynthia,West,female,"Jul 23, 1979",FL,Private,2020-07-15
+P102791,Gary,Smith,Male,1963-09-13,Pennsylvania,Private,2020-07-15
+P102796,Richard,Webster,Male,1997-09-19,North Carolina,Private,2020-07-16
+P102797,Shirley,Murphy,Female,"Dec 10, 1959",CA,Medicare,2020/07/16
+P107302,Craig,Mueller,Male,1997-05-29,MO,Private,"November 21, 2024"
+P102802,Bruce,Logan,Male,1986-03-05,Virginia,MEDICARE,2020-07-16
+P102810,Scott,Tran,m,NULL,Louisiana,Medicaid,2020-07-17
+P102816,RICHARD,LANG,male,"Apr 17, 1948",NJ ,Medicare ,2020-07-19
+P102822,Carol,DeLuca,Female,1946-07-07,Texas,Medicare,2020-07-20
+P102829,clarence,Morrison,,1944-04-10,Texas,MEDICARE,2020/07/20
+P102831,Brandon,Miller,Male,"Jul 31, 1990",Connecticut,Medicaid,"Jul 21, 2020"
+P102838,Dawn,Harmon,FEMALE,1954/01/07,Pennsylvania,medicare,2020-07-23
+P102841,Andrew,Gibson,Male,"May 26, 1975",MO,Medicaid,"Jul 24, 2020"
+P102846,Kevin,Jordan,Male,1960-10-11,Virginia,Medicare,2020-07-24
+P102852,Kenneth,Johnson,MALE,1934-05-11,ILLINOIS,Medicare,2020-07-26
+P102858,Lori,Heath,FEMALE,28-Sep-1943,texas,Medicare,2020-07-26
+P102865,william,Hunter,M,"September 6, 1975",CA,private,2020-07-27
+P102866,Theodore,Price,Male,1943-05-24,Pennsylvania,Medicare,2020-07-28
+P102873,Steven,Perry,Male,1972-06-17,Virginia,Self-Pay,2020-08-01
+P102875,Anjali,Moore,Female,"May 3, 1998",Iowa,Private,2020-08-01
+P102880,Lisa,Young,Female,,MI,Medicare,2020-08-04
+P102884,Dorothy,Green,Female,05-Nov-1946,Illinois,Private,2020-08-05
+P102888,Evelyn,Wallace,Female,1945-09-26,pa,Medicare,2020-08-07
+P102889,derrick,Mcgee,-,"May 22, 1971",Ohio,Medicaid,2020-08-07
+P102894,KEITH,Morris,Male,"November 7, 1931",AZ,Medicare,"August 9, 2020"
+P102902,Maria,Ramirez,Female,1982-12-16,Florida,Private,"August 9, 2020"
+P102908,Mary,smith,FEMALE,1952-02-01,Michigan,Medicare,2020-08-11
+P102912, Courtney,Barajas,Female,1991-12-19,South Carolina,Private,"Aug 15, 2020"
+P102919,Frances,Solis,Female,1950-04-17,Connecticut,Medicare,2020/08/18
+P102923,Mary,Sims,Female,1951-09-15,Louisiana,,
+P102931,Shirley,Pierce,FEMALE,1951-02-07,Ohio,Medicare,2020-08-26
+P102932,Michelle,Lewis  ,Female,"August 5, 1974",CT,Medicaid,2020-08-29
+P102938,Kenneth,Wright,M,1951-01-06,,Medicare,2020-09-01
+P102939,BETH,Rodriguez,Female,24-Jul-1952,NE,Medicare,2020-09-01
+P102946,Emily,Smith,Female,1991-08-03,,MEDICAID,2020-09-01
+P102950,Joshua,Luna,Male,"Apr 05, 1993",New Jersey,Private,2020-09-02
+P102953,Stephanie,Gordon,Female,"Aug 12, 1961",Florida,Private,2020-09-03
+P102959,Susan,Taylor, Female,1962-10-13,New York,Private,2020-09-08
+P102966,Christine,Dennis,Female,1953-12-09,New York,Medicare,2020/09/15
+P102971,Wendy,Adams,F,1979-07-18,TX,Medicaid,2020/09/16
+P102978,Jennifer,Khan,Female,1962-08-27,AR,Private,2020/09/16
+P102984,arjun,Nguyen,Male,1998-08-16,Wisconsin,Self-Pay,2020-09-16
+P102988,Debra,Gillespie,F,26-Jun-1962,Florida,Medicaid,2020-09-18
+P102991,Mei,Todd,Female,1963-06-09,Pennsylvania,medicaid,2020-09-18
+P102992,Ronald,Garcia,Male,1929-11-03,Illinois,Medicare,2020-09-18
+P102995,anne,Ward,Female,NULL,California,Medicaid,2020/09/19
+P102997,Alexander,Diaz,Male,1984-10-31,NY,Medicaid,2020-09-24
+P102998,  lauren,Hatfield,NULL,15-Oct-1998,GA,Self-Pay,2020-09-24
+P103001,Sylvia,Thomas,Female,1954-07-20,Wisconsin,Medicare,"Sep 27, 2020"
+P103005,Denise,Blevins,FEMALE,1976-06-25,OR,Medicaid,2020-09-28
+P103011,Linda,Stewart ,Female,06-May-1959,florida,Medicare,2020-10-01
+P103017,Kyle,Smith,Male,1996-09-10,Illinois,Private,2020-10-02
+P103025,David,Garcia,M,1962-03-08,FLORIDA,Private,2020-10-02
+P103033,Harold,Davis,Male,1939-12-23,North Carolina,Medicaid,2020/10/04
+P103038,Keith,Parker,Male,"September 3, 1957",Tennessee,Medicaid,2020-10-07
+P103043,Evelyn,Kelly,Female,1943-03-13,New York,Private Insurance,2020-10-08
+P103044,Tammy,Clark-Cole,Female,1956-05-28,California,Medicare,2020-10-10
+P103049,jessica,Ellis,Female,1983/08/09,PENNSYLVANIA,Private,2020-10-12
+P103055,Shirley,Ochoa,Female,"November 6, 1946",WISCONSIN,Medicare,12-Oct-2020
+P103059,Betty,Ball,Female,-,Missouri,Medicare,13-Oct-2020
+P103065,Geraldine,Hebert  ,Female,1934-07-16,OH,Medicare,2020-10-15
+P103068,William,Merritt,male,1939-06-11,Texas,Private,2020-10-15
+P103073,Maria,Rivera,Female,1960/07/05,Illinois,Medicare,2020-10-17
+P103076,Todd,Prince,Male,1956/08/31,Texas,Medicare,20-Oct-2020
+P106443,Paula,Santos,Female,1958-08-01,Alabama,Medicare ,2023-12-25
+P103080,Jessica,Porter,Female,1990-04-25,New York,Self-Pay,2020/10/23
+P103085,Natalie,White,Female,2002-09-17,Kentucky,Unknown,2020-10-23
+P103090,Yvette,Johnson,Female,"Nov 18, 1976",Florida,Private,2020-10-24
+P103091,Austin,Wyatt  ,Male,26-Nov-1991,Indiana,PRIVATE,2020-10-25
+P103093,Margaret,Clark,Female,1970/01/22,Ohio,MEDICARE,"Oct 26, 2020"
+P103094,virginia,Bush,,1947-11-11,Texas,Self Pay,2020-10-26
+P103099,Pamela,Meyer,F,1965-08-05,Georgia,Private,2020-10-29
+P103100,Cynthia,Freeman,Female,1971-02-27,California,MEDICARE,"Oct 29, 2020"
+P103101,Angela,Johnson,Female,1956-03-13,California,Medicare,2020-10-29
+P103107,Helen,Smith,F,1944-01-02,New Hampshire,Private,2020-10-30
+P103113,Christian,Shelton,m,25-Nov-1984,Massachusetts  ,Private,"Nov 02, 2020"
+P103115,Deborah,Jimenez,Female,1972-09-19,Michigan,Medicaid,2020-11-07
+P103118,Brian,Aguilar,Male,,California,Private,"November 8, 2020"
+P103120,Linda,Mcintyre,Female,1953-05-18,Texas,MEDICARE,2020-11-09
+P103122,Nathan,Shea,Male,07-Mar-1968,California,Private,2020/11/11
+P103124,Eric,Pearson,m,1968/07/22,North Carolina,Medicare,2020-11-12
+P103129,Leonard,Anthony,Male,"Apr 26, 1973",Missouri,Private,2020-11-12
+P103134,Jordan,DOMINGUEZ,M,2000-04-13,california,Medicaid ,"Nov 13, 2020"
+P103137,JACK,Liu,Male,"October 22, 1940",New York,,"Nov 20, 2020"
+P103145,Ximena, Winters,Female,2002-08-03,Tennessee,Private,2020/11/21
+P103148,Mary,Oliver,Female,1943-07-01,Ohio,Medicare,2020/11/26
+P103155,laura,May,Female,1951-06-25,Nevada,Medicaid,2020-11-27
+P103158,felicia,Krause,Female,1973/07/20,Florida,Private,28-Nov-2020
+P103166,Sharon,Garrett,FEMALE,1989-11-24,New York,Medicaid,2020-12-01
+P103169,Jennifer,  Brooks,Female,18-Mar-1964,FL,Private,03-Dec-2020
+P103170,Joshua,Carlson,Male,1986-02-19,Pennsylvania,Medicare,"Dec 04, 2020"
+P103177,Shirley,Tucker,female,1951/03/15,Florida,Medicare,2020-12-10
+P103178,Dorothy,Perkins,Female,10-Sep-1947,New Jersey,Medicare,2020-12-10
+P103179,JAMES,Fields,Male,1944-10-22,NULL,Medicare,2020-12-10
+P103183,Laura,Pruitt,Female,1959/06/09,Florida,Medicare,2020-12-11
+P103187,Anthony,Mathis,Male,1967-03-20,ut,Medicaid,17-Dec-2020
+P103190,Lori,Bryant,F,1964-07-25,Nebraska,Private,2020-12-17
+P103196,KIARA,Reynolds,Female,1946-04-19,wv,Medicare,18-Dec-2020
+P103202,Stephen,Burton,M,1974-10-17,nc,private,2020/12/20
+P103207,Tamara,Stewart,Female,1947/07/22,FL,,2020-12-22
+P103214,Courtney,HART,NULL,"Jan 07, 1997",Michigan,Medicaid,2020-12-23
+P103216,Lauren,Browning,Female,1991-07-14,Michigan,Medicaid,2020-12-23
+P103219,Barbara,Martin,N/A,1936/10/25,Pennsylvania,Medicare,2020-12-24
+P103227,Thomas,NULL,Male,1958/11/25,Texas,Medicare,2020-12-25
+P103230,Amy,Gutierrez,Female,1959-06-26,Louisiana,self-pay,"Dec 28, 2020"
+P103232,Christine,Irwin,female,"February 11, 1953",GA,Medicare,28-Dec-2020
+P103237,Lisa,Blevins,Female,1954-12-18,Arkansas,Medicare,"December 31, 2020"
+P103245,Amber,James ,F,"July 17, 1964",Virginia,Private,2020/12/31
+P103246,Jamal,Clark,,1961/01/05,Indiana,Medicaid,2021-01-01
+P103247,David,Perkins,M,1927-11-24,California,Medicare,"Jan 01, 2021"
+P103252,Mariana,RIOS,female,1983-12-26,TN,,01-Jan-2021
+P103254,Stanley,baker,M,1926-12-26,WASHINGTON,Medicare,2021-01-02
+P103256,Cody,davenport,MALE,1995-03-10,Nevada,Medicaid,2021-01-05
+P103257,sharon,Moore-Ponce,Female,1965-10-06,KS,Self-Pay,2021-01-07
+P103263,Pamela,Gordon,F,1955-02-24,Michigan,Medicare,
+P103266,Howard,Wilson,Male,1941-01-01,CA,Tricare,"Jan 12, 2021"
+P103270,Jamal,Wade,M,1987-06-30,MN,Medicaid,2021-01-14
+P103271,Sarah, Williams,Female,1999-03-07,Nebraska,Private Insurance,"January 18, 2021"
+P103278,Craig,  Williams,Male,1936-12-15,texas,Medicare,2021-01-19
+P103282,Lillian,Garcia,Female,1930-08-16,Georgia,Medicare,2021-01-22
+P103284,Lawrence,Wolf,Male,1940-09-02,Kentucky,Medicare,"Jan 25, 2021"
+P103289,Lauren,Sullivan,Female,1993-12-28,AL ,Medicaid,N/A
+P103290,Suzanne,Phelps,Female,02-Mar-1977,FLORIDA,Self-Pay,2021-01-28
+P103295,Luis,Anderson,Male,1963-12-27,MT,TRICARE,2021-01-28
+P103303,Robert,NULL,M,1940-09-08,Utah,MEDICAID,2021-01-28
+P101909,Heather,Guerra,Female,"Aug 20, 1956",Kentucky,MEDICARE,"Sep 17, 2019"
+P103305,Susan,Soto,female,1963-10-13,Maryland,Private,29-Jan-2021
+P103308,Shawn,Jenkins,male,1975-05-10,Pennsylvania,private,31-Jan-2021
+P103316,Jessica,Meyers,Female,1977-06-25,al,,2021/01/31
+P103319,Lois,Torres,Female,1943-01-29,Washington,Medicare,n/a
+P107245,Douglas,Joseph-Cardenas,Male,1963-09-08,KS,Medicaid ,2024-11-01
+P103322,Troy,Ramirez,Male,1959-01-31,Florida,Medicare,01-Feb-2021
+P103326,Chad,Alvarez,Male,1953-09-02,North Carolina,Medicare,2021-02-05
+P103331,Nathaniel,Drake,Male,1952-09-26,Texas,Private Insurance,NULL
+P103336,Patricia,Mitchell,Female,1937/01/25,California,Medicare,2021-02-09
+P103341,Betty,Robinson,Female,1942-07-29,Alabama,Medicare,2021-02-10
+P103345,Sandra,maynard,Female,1987-06-25,Arkansas,Medicaid,10-Feb-2021
+P103349,,Hahn,Female,1977-05-11,Louisiana,Unknown,11-Feb-2021
+P103354,Courtney,Montoya,F,1998-08-01,KY,MEDICAID,2021/02/11
+P100187,Frances,Rodgers,F,1942/11/15,Connecticut,MEDICAID,2018-02-21
+P103359,lori,Taylor,Female,1955-02-09,nc,Medicare,2021-02-16
+P103366,Mark,anderson,male,1959-06-05,,Medicare,2021-02-19
+P103373,Michelle,diaz,,1975-06-29,Florida,Private,2021-02-21
+P103381,Darren,Hobbs,Male,Unknown,North Carolina,Private,2021-02-23
+P103385,Joshua,Finley,Male,1985-09-13,FL,Private,2021-02-24
+P103392,Debra,black,Female,1967-02-01,PA,Medicaid,2021-02-24
+P103396,Tracy,Bryant,female,1953-12-05,Texas,Medicaid,2021-02-26
+P103397,  Jeffrey,Lopez,Male,1954-08-29,Pennsylvania,Medicare,2021-03-04
+P103405,Ashley,Wright,Female ,1988-06-12,Pennsylvania,,2021-03-04
+P103409,shelby,Barker,F,"Oct 30, 1992",IL,Private,
+P103414,Yvette,Molina, Female,1958-04-13,New Hampshire,MEDICARE,2021-03-06
+P103416,Edgar,Little,Male,1952/03/17,nj,Medicare,2021/03/07
+P103424,Brian,Foster,Male,1952/09/27,California,Medicare,"Mar 10, 2021"
+P103431,Robert,Hawkins,Male,1939-11-28,DE,Medicare,2021-03-10
+P103438,Linda,Hansen,Female,1971/07/04,  California,Medicaid,2021-03-12
+P103445,Madison,Jacobson,NULL,1987-09-20,Florida,Private,2021/03/12
+P103451,Samantha,Massey,FEMALE,1959-09-23,IL ,Medicare,2021/03/13
+P103458,Dawn,Carney,Female,1964-02-28,Michigan,Private,2021-03-14
+P103463,Chelsea,Marshall,female,1984-08-15,Pennsylvania,Private,2021-03-16
+P103468,Dylan,mitchell,M,1992/12/27,PA,NaN,2021-03-16
+P103475,Taylor,Stark,FEMALE,1995-02-16,MI,Tricare,"Mar 17, 2021"
+P103479,Jennifer,Quinn,female,1969-02-19,Ohio,Private,2021-03-17
+P103480,Beth,n/a,FEMALE,1968-05-24,Missouri,Private,2021-03-18
+P103482,Destiny,Rivera,female,1992/01/19,Washington,Private,"Mar 23, 2021"
+P103487,Patrick,CRAWFORD,Male,"March 7, 1934",Alabama,Medicare,24-Mar-2021
+P103491,EMILY,Sims,female,1983-12-01,Nebraska,Medicare,25-Mar-2021
+P103497,Angela,Dorsey,Female,1976-05-24,California,Private,"Mar 25, 2021"
+P103504,Timothy,Martin,MALE,1985-07-13,Pennsylvania,Self-Pay,2021-03-26
+P103507,Phyllis,leon,Female,1952-02-21,California,Medicare ,2021-03-28
+P103512,Richard,kelley,Male,1996-01-17,WV,Private,29-Mar-2021
+P103515,William,Smith,Male,1965-05-04,Connecticut,Private,2021/03/29
+P103523,  Margaret,Morales,Female,1941-02-25,MN,Medicare,2021-03-31
+P103531,William,stevens,Male,"July 7, 1945",Pennsylvania,Medicare,2021-04-01
+P103535,Colleen,Thompson,Female,1987-09-01,,Medicaid,"Apr 02, 2021"
+P103543,Jessica,FLORES,Female,1983-02-03,Kentucky,Private,"April 2, 2021"
+P105039,Anjali,Smith,female,1957-04-22,Illinois,Medicare,"August 7, 2022"
+P103550,karen,Kramer,Female,1958-10-01,Minnesota,MEDICARE,2021-04-08
+P103553,Janet,Jensen,Female,1951-05-25,Massachusetts,MEDICARE,2021-04-09
+P103561,Imani,Wood,Female,1983-07-30,Missouri,Private,2021/04/13
+P103568,Vanessa,Campbell,FEMALE,1987-01-14,California,Private,2021-04-13
+P103571,Linda,Jones,Female,1969-04-02,NC ,Medicaid,2021-04-14
+P103573,Sarah,Martinez,Female,1985/11/03,Iowa,private,2021-04-17
+P103578,Jessica,Macdonald,Female,1997-02-05,Florida,Private,2021/04/18
+P103584,JANET,Evans,Female,1941-08-10,Wisconsin,Medicare,2021-04-18
+P103588,Juan,Thomas,Male ,1953-12-15,SC,Medicare,2021/04/19
+P103591,Cynthia,Hoffman,Female,1953-05-28,Florida,Medicare,2021-04-19
+P103598,Debra,White,Female,1993-02-25,Virginia,Private,2021-04-21
+P103603,Sofia,Smith,Female,1990-07-28,Minnesota,Private,2021/04/22
+P103610,Morgan,Edwards,Female,1980-03-13,Kansas,private,2021-04-23
+P103613,Gerald,Warren,Male,1946-02-16,FL,Medicare,2021-04-23
+P103621,Jacob,Hall,M,1979-05-20,Kentucky,Private,"Apr 27, 2021"
+P103622,Darryl,Dean,m,"Jul 07, 1966",Florida,,2021-04-27
+P103629,Christine,Scott,Female,1968-10-24,FL,Medicare,2021-04-28
+P103630,Daniela, bell,Female,1954-09-23,Pennsylvania,Medicare,2021-04-28
+P103633,Jorge,Moyer,Male,1953-09-19,Florida,Medicare,2021/04/29
+P103638,James,Martinez,Male,1978-04-14,Unknown,Private,2021/04/30
+P103645,Jared,Chapman,Male,1991-05-25,Kentucky,Private,2021-04-30
+P103649,Steven,Moreno,Male,1977-12-14,Florida,Private,2021-05-03
+P103651,Destiny  ,Logan,Female,1987-05-01,Pennsylvania,Private,2021-05-03
+P103652,Jessica,Gray,female,1993-05-05,ny,Self-Pay,04-May-2021
+P103659,Heather,Harris,-,1953-09-20,Mississippi,Private,2021-05-06
+P103661,Mark,Knox,M,1974/08/31,Florida,Medicaid,Unknown
+P103662,Joan,Wolf,female,17-Jan-1944,Texas,Medicare,2021-05-08
+P103670,Tracy,Miller,FEMALE,1956/03/30,Virginia,Medicare,2021-05-11
+P103674,Marilyn,Mitchell,Female,1945-11-23,Pennsylvania,Medicare,2021/05/12
+P103679,Jessica,Fowler,F,1985-04-22,NC,Self-Pay,"May 12, 2021"
+P103686,James,Henry,male,1945-11-27,MD,Medicare,2021/05/15
+P103691,Roger,Rodgers,Male,1964-01-08,Texas,Private,2021/05/16
+P103693,Olivia,  schultz,N/A,1993-03-24,  Missouri,Private,2021-05-18
+P103695,Carl,Mcdonald,,31-Mar-1947,MI,Private,2021-05-18
+P103698,Austin,Taylor,Male,2002-12-08,Arkansas,Private,2021-05-18
+P103706,Dawn,Hodge,Female,1953-12-30,FL,Medicare,NULL
+P103708,tanya,Carr,Female,25-Nov-1957,Washington,Medicare,2021-05-19
+P103712,Pamela,  Colon,Female,16-Apr-1954,florida,Medicare,2021/05/20
+P103716,russell,Williams,Male,1969-03-07,nc,Private,2021-05-21
+P103718,Steven,Smith,male,"Nov 25, 1960",Michigan,Medicare,2021-05-21
+P103719,Luis,Lindsey,Male,06-Aug-1995,,-,2021-05-23
+P103727,Kelly,Lewis,Female,1948/04/23,North Carolina,Medicare,"May 24, 2021"
+P103732,Marvin,Warren,Male,"May 23, 1949",mississippi,Medicare,"May 27, 2021"
+P103739,William,Hamilton,Male,1966-11-07,Minnesota,Medicaid,"May 28, 2021"
+P103747,Priya,Jackson-Hull,female,1972-03-02,FL,Private,2021-05-31
+P103755,Maria,Porter,Female,1970-03-08,Washington,Self-Pay,"Jun 04, 2021"
+P103758,Evan,Arnold,Male,18-Oct-1966,Illinois,Private,2021-06-07
+P103759,Diego,Campbell,Male,1985/01/06,Texas,Private,2021-06-07
+P103760,ALEJANDRO,Coleman,Male,1991-04-21,Texas,Medicaid,"Jun 10, 2021"
+P103766,Margaret,Barnett,female,1940-04-13,Maryland,Medicare,2021-06-10
+P105992,Linda,Powell,Female,1978/01/24,FL,Self-Pay,"Jul 12, 2023"
+P103770,Carlos,Walker,,"August 3, 1957",Louisiana,Medicare,"June 11, 2021"
+P103773,Martha,Gomez,Female,"Sep 26, 1930",Nevada,N/A,2021-06-15
+P103778,JACOB,Carter,Male,1998-02-16,N/A,Medicaid,2021-06-15
+P103779,Megan,Rodriguez,Female,25-Jul-1985,pa,Private,2021-06-15
+P103783,Tammy,Gibson,Female,"February 24, 1976",California,Medicaid,2021-06-17
+P103790,Jeffrey, Campbell,Male,1972-09-17,New York,private,2021-06-17
+P103792,Carlos,Jones,Male,1972-09-17,Virginia,medicaid,2021-06-20
+P103798,cynthia,Richard,Female,1971-02-08,Michigan,Private,20-Jun-2021
+P103803,Margaret,Austin ,,22-Dec-1945,North Carolina,Medicare,2021/06/20
+P103808,Stephen,Mueller,m,1952-10-12,Tennessee,Medicare ,2021-06-21
+P103815,Robin,Pope,Female,23-Aug-1978,Florida,Private,22-Jun-2021
+P103819,  Javier,Smith,Male,1977-08-18,Minnesota,,22-Jun-2021
+P103822,Janet,Rogers,Female,1970-04-29,Texas,Medicaid ,2021/06/23
+P103824,Maxine,Castillo,Female,"May 05, 1951",Alabama,Medicare,2021/06/29
+P103831,Stephen,Wilson,male,1958-01-15,Idaho,Medicare,2021-07-01
+P103837,lisa,Huber,Female,1941-12-28,CALIFORNIA,NULL,2021/07/01
+P103843,Brian,Van Dyke,Male,"Aug 27, 1954",WYOMING,Private,01-Jul-2021
+P103847,Brian,NaN,Male,"Mar 24, 1979",New Jersey,Private,02-Jul-2021
+P103852,Noah,Gordon,Male,NULL,SOUTH CAROLINA,Private Insurance,"Jul 02, 2021"
+P103858,Dylan,Kirk,M,"July 15, 1962",ca,Medicaid,2021-07-02
+P103860,Jason,Burch,Male,06-Dec-1966,New York,medicare,08-Jul-2021
+P103865,Lisa,Harmon,Female,1959-09-22,Colorado,Tricare,2021-07-09
+P103872,Jeffrey,Russell,Male,21-Aug-1967,Ohio,Private,2021/07/12
+P103872,Jeffrey,Russell,Male,21-Aug-1967,Ohio,Private,2021/07/12
+P103878,Jennifer,Miller, Female,1948-11-25,OH ,Medicare,"July 15, 2021"
+P103882,Scott,Anderson,Male,"Sep 19, 1958",Wisconsin,Private,2021-07-16
+P103885,James,Hunter,Male,"April 21, 1937",New York,Medicare,"July 18, 2021"
+P103887,Duane,Flowers,male,"February 1, 1948",California ,Medicare,2021-07-19
+P103891,Madison,Cooper,Female,1984-09-07,Oklahoma,private,2021/07/21
+P103894,Rachel,Perry,F,1981-03-26,tn,Private,2021-07-22
+P103898,steven,Burnett,male,1969-04-28,pa,Unknown,2021-07-23
+P103899,Shirley,Robertson,Female,"Jul 05, 1948",utah,TRICARE,2021-07-26
+P103906,Carol  ,Watkins ,Female,"November 9, 1949",Texas,Medicare,2021-07-26
+P103910,Melvin,thompson,male,1976-01-07,California,Private,2021-07-28
+P103914,KAREN,YOUNG,Female,1965-09-21,California,Self-Pay,2021-07-29
+P103917,Gregory,Robbins,M,1965-11-08,ny,Private,01-Aug-2021
+P103919,Carol,Coleman,F,09-Dec-1946,Florida,MEDICARE,2021-08-02
+P103920,Gerald,Walsh,M,1930-03-03,TX,medicare,02-Aug-2021
+P103923,Alexis,Austin,female,1992-07-21,Georgia,Private Insurance,2021/08/03
+P103929,Joseph,Zuniga,Male ,1968-01-30,New York,Private,2021-08-04
+P103934,Jean,Bass,Female,1947-12-10,New York,Medicare,"Aug 05, 2021"
+P103940,Karen,Mitchell,Female,1980-10-29,Illinois, Private,2021-08-06
+P103946,Marjorie,Kramer,Female,1952-09-16,California,Private,2021-08-08
+P103951,Mark,Carter, Male,1962-09-16,North Dakota,Private,2021-08-09
+P103959,Mary,Wagner,Female,1950-06-03,Kentucky,Medicare,"Aug 09, 2021"
+P103966,Timothy,Snyder,Male,1961-06-02,N/A,n/a,2021-08-11
+P103972,Earl,Smith,Male,1941-03-14,Michigan,medicare,2021-08-11
+P103979,  Karen,Shelton,NULL,1957-12-28,ok,Medicare,2021-08-13
+P103983,Jessica,Garcia,F,"August 12, 2002",CA,N/A,"Aug 13, 2021"
+P103987,Kelly,Parker,Female,1963-12-07,Florida,Medicaid,"Aug 16, 2021"
+P103988,Robin,Chambers,Female,,Georgia,Private,2021-08-19
+P103992,Samantha,Wright ,Female,1983-03-19,Georgia,Private,2021-08-19
+P103995,Virginia,Williams,Female,21-Nov-1943,California,Medicare,"August 19, 2021"
+P104003,Joan,HERNANDEZ,F,1942-02-08,Arkansas,Medicare ,2021/08/26
+P104008,N/A,Mueller, Female,01-Oct-1962,Wisconsin,Medicaid,29-Aug-2021
+P104014,Alexander ,James,M,2003/05/28,Florida,Medicare,Unknown
+P104022,EMILY,White,Female,1992-10-03,il,Self-Pay,2021-08-30
+P104025,Ryan,Benson,Male,15-Dec-1996,West Virginia,Self-Pay,2021-09-03
+P104031,Cody,Jackson,male,1987-02-01,Oregon,Private,2021-09-03
+P104038,Rachel,Rosales,FEMALE,,California ,Self-Pay,"September 3, 2021"
+P104046,David,Flynn,Male,1955-11-24,California,Medicare,2021-09-05
+P104054, George,POWELL,Male,31-Oct-1945,fl,Private,2021/09/06
+P104055,Margaret,Reyes,Female,1947-04-20,Mississippi,Medicare,2021/09/07
+P104061,Jasmine,Howell,F,"Jun 06, 1983",Oregon,Private,2021-09-08
+P104065,Craig,Garcia,M,19-Oct-1977,AK,Private,2021-09-09
+P104069,Evelyn,O'Neill,Female,"August 3, 1951",Virginia,Private,2021/09/09
+P104072,Joan,MAYER, Female,"November 16, 1956",GA,Medicare,"September 10, 2021"
+P104075,Nancy,Wilson,Female,"October 13, 1951",Indiana,Medicare,2021-09-10
+P104083,Albert,Cline,male,"Mar 30, 1941",New York,Medicare,2021-09-16
+P104090,Ricardo,Lin,Male,1978/05/09,South Carolina,private,2021-09-16
+P104096,Timothy,Manning,m,1950-01-01,California,Medicare,2021/09/16
+P104102,Richard,Griffin,Male,1951/08/19,arizona,Medicare,2021-09-17
+P104107,Carol,Reed,female,03-Mar-1927,Georgia,Medicare,2021-09-21
+P104115,Thomas,Martinez,Male,1951-01-26,Arizona,Medicare,"September 28, 2021"
+P104122,Karen,Smith ,Female,1971-07-30,California,Private,2021-09-28
+P104128,Timothy,Howell,Male,1956-06-01,IL,Private ,2021-09-29
+P104134,Jordan,FUENTES,F,1940-02-23,Texas,MEDICARE,"October 2, 2021"
+P104142,Nathan,Lamb,M,1941-02-06,Minnesota,Medicare,04-Oct-2021
+P104146,Martha,Ingram,Female,1948-04-20,California,Medicare,07-Oct-2021
+P104147,Joan,Haney,Female,1944-05-03,Michigan,Medicare,"Oct 08, 2021"
+P104149,Larry,Williams,Male,21-Jun-1962,Tennessee,Self Pay,2021/10/08
+P104153,Stephen,Watkins,Male,"October 4, 1962",Georgia,Medicaid,2021-10-09
+P104155,Vanessa,Rogers,female,1996-09-19,Florida,Private,2021/10/11
+P104157,Roger,Mccarthy,Male,20-Jun-1980,MA ,Private,2021-10-12
+P104163,Frank,Ferrell,Male,1976-09-26,Wisconsin,Private,2021-10-12
+P104167,Jeffrey,Mitchell,Male,1967-09-08,California,Self-Pay,2021-10-13
+P104169,Melissa,Martinez,Female,28-May-1948,Florida,Medicare,14-Oct-2021
+P104177,Larry,Rogers,m,1958-12-07,Florida,Private,2021-10-14
+P104185,Lori,Nunez,Female,13-Nov-1960,Virginia,Medicare,2021-10-15
+P104193,James,Young,Male,1942-10-31,MS,Private ,2021-10-15
+P104197,Austin,Newton,Male ,"December 16, 1991",CA ,Medicaid,2021-10-17
+P104198,Gloria,Nunez,F,"March 9, 1947",New York,N/A,19-Oct-2021
+P104202,donna,Martin,Female,1943-05-16,New York,,"October 19, 2021"
+P104205,Michelle,Flores,Female,"Jun 23, 1979",,Self-Pay,2021-10-20
+P104210,Randall,Williams,Male,1992-08-22,Washington,PRIVATE,2021-10-20
+P104213,Jeffrey,Pearson,M,1981/04/13,Maine,Medicare,2021-10-21
+P104215,Andrew,Mccullough,Male,1953-01-19,California,Medicare,2021-10-22
+P104217,Jessica,reynolds,Female,1989/12/06,Illinois,Medicare,2021-10-22
+P104225,Lisa,Ortega,Female,16-Mar-1972,indiana,,2021-10-28
+P104232,Danielle,Pennington,Female,1978-05-01,Ohio,Private,"Oct 31, 2021"
+P104238,MARY,Gibbs,Female,1951-08-05,Texas,Medicare,2021/11/01
+P104245,Elizabeth,Thomas,Female,1998-12-11,North Carolina,Self-Pay,2021-11-02
+P104250,Gregory,Chapman,male,1957-11-26,Texas,medicare,2021-11-03
+P104253,CAROL,Moore,female,1946-04-05,New York,Private,2021-11-05
+P104259,Andrea,Stanley,Female,1974-03-26,Tennessee,Self-Pay,2021-11-06
+P104266,Alexander,Clark,Male,1963-06-26,AL,MEDICAID,2021-11-08
+P104269,Jessica,Hull,F,11-May-1987,Florida,Medicad,2021-11-09
+P104277,Aaliyah,Pollard,Female,1995-11-10,VA,,2021-11-12
+P104278,Melissa,Hernandez,FEMALE,"Apr 29, 1948",  California,Medicare,2021-11-12
+P104284,Thomas,Gill,Male,1951-09-19,washington,Medicare,2021-11-15
+P104285,tammy,Pope,Female,1958-12-04,Arizona,Medicare,"November 18, 2021"
+P104292,Michelle,Anderson,female,1956-07-21,Connecticut,Tricare,2021-11-19
+P104292,Michelle,Anderson,female,1956-07-21,Connecticut,Tricare,2021-11-19
+P104300,Gary,ORTIZ,MALE,1967-06-21,NEW YORK,Medicaid,2021-11-20
+P104301,Christine,Williams,,1962-11-01,Texas,,2021-11-21
+P104306, Doris,Wallace,Female,1954-06-07,California,,2021/11/22
+P104309,Donna,Palmer,Female,"May 16, 1942", Florida,Medicare,2021-11-23
+P104314,Michael,Reese,Male,1980-06-20,California,Medicaid,2021-11-24
+P104321,Henry,Manning,male,1949-03-23,PENNSYLVANIA,Medicare,"Nov 24, 2021"
+P104324,Kenneth,Watkins,Male,1949-12-10,NORTH CAROLINA,Medicare,2021/12/02
+P104332,SARAH,Kennedy,Female,"June 14, 1989",Minnesota,tricare,2021-12-04
+P104334,Ashley,Taylor,Female,1963-09-16,Arkansas,Private Insurance,2021-12-06
+P104335,Craig,Baker,Male,1982/05/25,Wisconsin,Self-Pay,2021-12-10
+P104340,,coleman-duncan,Female,1979-10-16,New Jersey,Medicaid,2021-12-10
+P104347,Ryan,Brown,Male,1988-08-08,ND,Private,2021-12-16
+P104349,Brandon,Thompson,Male,NaN,Ohio,Private,17-Dec-2021
+P104354,Victoria,Davis,Female,1998/01/03,New York,Private,2021-12-17
+P104359,Vernon,Buchanan,Male,1943/10/22,California,N/A,"Dec 18, 2021"
+P104366,Deborah,smith,,"Apr 13, 1982",WASHINGTON,Self-Pay,2021-12-18
+P104371,Andrew,Merritt,MALE,1995-08-11,Wisconsin,private,2021-12-19
+P104376,Gregory,Williams,Male,1962-07-07,Texas,Medicaid,"Dec 21, 2021"
+P104384, Christopher,Duffy,Male,1993/11/29,New York,Medicaid,"December 23, 2021"
+P104385,Jennifer,Oliver,Female,"August 24, 1962",N/A,Private,"Dec 23, 2021"
+P104393,larry,Nguyen,Male,1966/10/26,Colorado,,2021-12-24
+P104393,larry,Nguyen,Male,1966/10/26,Colorado,,2021-12-24
+P104397,Sarah,Nguyen,F,1961-01-12,CA,Private,2021-12-24
+P104404,Michelle,MCCONNELL,Female,1971/04/17,South Carolina,Private,2021-12-27
+P104405,John,Erickson,Male,1968-10-14,California,Private,"Dec 27, 2021"
+P104413,Mark,Black,Male,1961-04-14,Georgia,Medicare,2021-12-29
+P104420,Charles,Henson,Male,1951-09-22,california,medicare,2021/12/31
+P104422,Roger,Stewart,Male,,Tennessee,Medicare,31-Dec-2021
+P104424,Margaret,Jones,Female,1948-12-09,MN,Medicare,2022-01-05
+P104432,Elizabeth,Wells,Female,17-Dec-2002,Illinois,Medicaid,2022-01-06
+P104438,Anjali,Rice,Female,1984/04/26,Pennsylvania,Private,2022-01-06
+P104446,Mary,Santiago-Mccullough,Female,10-Mar-1981,Indiana,Private,2022-01-11
+P104448,Jonathan,Delgado,male,"Jun 20, 2001",Texas,Private,2022-01-16
+P104455,Cynthia,Rodgers,Female,"December 29, 1977",TX ,Medicaid,2022-01-17
+P104460,Lisa,Walters,Female,"December 7, 1966",ohio,Medicaid,18-Jan-2022
+P104462,Annette,Cochran,Female,1967-01-05,Florida,Private,"January 19, 2022"
+P104464,William,Robinson,Male,1945-06-13,California,NULL,"January 24, 2022"
+P104469,Joan,Blair,Female,1947-09-19,Massachusetts,MEDICARE,"January 27, 2022"
+P104473,Roger,McCarthy,m,1952-10-03,Texas,medicare,2022-01-27
+P104480,Robert,Wiggins,Male,1958-01-05,indiana,Medicare,2022-01-28
+P104487,Austin,lawson,Male,"Apr 13, 1984",New York,Medicaid,"February 2, 2022"
+P104488,Jose,Berry,Male,1938-12-21,Missouri,Medicare,2022-02-02
+P104496,Deborah,Doyle,F,1960-10-05,Florida,medicare,2022-02-04
+P104501,Gerald,Bryant,Male,1951/09/08,South Carolina,Medicare,2022-02-04
+P104503,Jessica,Owen,F,"Dec 21, 1979",Ohio,MEDICARE,2022-02-06
+P104506,Kayla,Ayala,Female,1994-08-04,VA,Private Insurance,2022-02-09
+P104509,Monica,Bush,Female,1958-03-25,Florida,Medicare,2022-02-10
+P104513,Michelle,Gaines  ,Female,1958-09-04,Florida,Medcare,2022-02-10
+P104519,Donald,Duncan,M,1945-03-26,Georgia,Medicare,2022-02-12
+P104523,Andrew,Roach,male,1986-06-30,az,Medicare,2022/02/13
+P104531,Joshua,Golden,Male,2002-02-14,IN,Medicaid,2022-02-16
+P104533,Courtney,Jenkins,F,1999/04/30,Wisconsin,Private,"February 16, 2022"
+P104541,zachary,Hughes,Male,1989-11-05,  South Carolina, Private,2022/02/17
+P104544,Kara,Williams-Glenn,Female,1986-06-13,TX,Private,2022-02-17
+P104546,Maxine,Howell,Female,1936-06-09,CO ,Medicare,2022-02-18
+P104548,Jennifer,Miller,Female,1965-07-17,New York,Private,2022/02/19
+P104554,John,Garza,M,"Mar 30, 1934",Virginia,Medicare,2022-02-21
+P104560,Timothy,Meza,M,-,MI,Medicare,2022-02-23
+P104563,Bernard,mason,M,1945-06-14,MA,Medicare,"February 25, 2022"
+P104566,Hayden,Love,Male,1957-04-27,Colorado,Medicare,2022-02-25
+P104573,Annette,Brock,female,1954/05/27,Hawaii,Private,2022-03-03
+P104578,Madison,Frank,F,1987-01-21,MD,Private,2022-03-04
+P104583,Hannah,Castillo , Female,1977-08-31,Texas,Private,2022-03-04
+P104591,Noah  ,Washington,Male,1989-04-13,ARIZONA,Private,2022-03-04
+P104595,Fred,bruce,Male,22-Jun-1952,Pennsylvania,Medicare,2022-03-06
+P104600,Samantha,Hill,Female,1998-02-11,Florida,Private,2022-03-07
+P104602,Ruth,O'Brien,Female,1933-11-14,Colorado,Medicare,2022-03-08
+P104608,Dawn,Smith,Female,26-Feb-1966,Florida,Private Insurance,10-Mar-2022
+P104612,Bernice,Gonzalez, Female,"May 29, 1952",California,Medicare,"Mar 11, 2022"
+P104616,Edward,Adams,Male,"September 11, 1952",Missouri,Private Insurance,2022-03-12
+P104623,Sylvia,Howe,N/A,1944-01-14,NC,Medicare,2022-03-15
+P104627,Mary,Wells,Female,1934-10-17,New York,N/A,2022-03-15
+P104631,Timothy,Allen,Male,1981-08-01,CA,Private ,2022-03-15
+P104637,Evan,Byrd,M,"Sep 22, 2001",Illinois,PRIVATE,"Mar 18, 2022"
+P104641,  Beverly,Mitchell,f,NULL,Louisiana,Medicare,"Mar 21, 2022"
+P104649,Craig, GARCIA,male,"Jun 04, 1985",Illinois,Private,"Mar 22, 2022"
+P104657,Adam,Smith,Male,1944/02/25,Texas,Private,23-Mar-2022
+P104662,Roger  ,Erickson,Male,1949-11-22,Pennsylvania,Medicare,2022/03/29
+P104664,Jessica,Santos,Female,1968-11-19,Florida,,"Apr 01, 2022"
+P104672,Steven,Hayes,Male,17-Dec-1975,Texas,Private,2022-04-01
+P104675,Diane,Mack,Female,21-Aug-1980,NORTH CAROLINA,TRICARE,"Apr 03, 2022"
+P104676,Michelle,Rivera,Female,1956-10-14,California,Medicare,"April 4, 2022"
+P104677,Philip,Gibson,Male,1986-07-02,California,Medicaid,2022-04-06
+P104681,Carl,Sharp,Male,1949-05-28,Illinois,Private,2022-04-07
+P104684,Martha,Hubbard,Female,1946/08/27,Alabama,medicare,2022-04-08
+P104688,Joan,Watson,Female,1929-02-17,Florida,Medicare,2022/04/08
+P104695,Elaine,Washington,Female,1942-09-28,California,private,2022-04-11
+P104698,Tammy,Reed,Female,1968-03-06,South Carolina,Private,2022-04-11
+P104701,Ronald,Garza,Male,1951-01-09,South Carolina,Medicare,2022-04-12
+P104703,Joan,Williams,female,1939-09-06,CONNECTICUT,Medicare,2022/04/12
+P104704,Janet,Wang,Female,1931-05-18,LA,Medicaid,2022-04-13
+P104712,Maria,Mcguire,Female,1979-06-03,Illinois,Medicaid,2022/04/14
+P104718,Danielle,Davila,Female,2003-02-19,Arizona,Private,2022/04/14
+P104724,Todd ,Long-Martinez,Male,1978-06-26,CA,Medicaid,14-Apr-2022
+P104730,Diego,Roberts,Male,1990-12-07,Texas,Private,"Apr 15, 2022"
+P104734,Helen,Sanders,Female,1941-05-29,South Carolina,,2022-04-16
+P104736,  Timothy,Diaz,Male,1986-03-20,FL ,Private,2022-04-19
+P104741,Teresa,Curry,Female,1954-10-12,New Jersey,Medicare,19-Apr-2022
+P104742,BARBARA,Peters,f,10-Mar-1950,Maryland,Medicare,n/a
+P104746,Hunter,Simon,Male,2002-05-27,Oregon,private,2022-04-21
+P104749,NORMAN,Harris,M,1978-07-28,Oregon,Private,2022-04-23
+P104750,Angela,Garcia,Female,08-Apr-1966,Texas,Medicaid,2022/04/23
+P104752,stephen,Webster,Male,1966-07-15,Washington,Self Pay,"April 27, 2022"
+P104758,Michael,Marshall,Male,1966-05-25,California,,27-Apr-2022
+P104765,Troy,Wyatt,Male,1965-02-04,california,Private,2022/04/29
+P104771,Patricia,Holmes,F,"Apr 19, 1946",Pennsylvania,medicare,2022-04-29
+P104775,James,Hansen,Male,1947/07/30,North Carolina,Medicare,2022-05-05
+P104778,Margaret,Anderson,Female,"Oct 30, 1952",Wisconsin,Medicare,2022-05-05
+P104780,Chad,Willis,Male,1956-11-07,California,Medicare,2022-05-06
+P104786,John,Ferguson,M,1937/06/27,Hawaii,Medicare,2022-05-12
+P104792,Carlos,Mullen,Male,1961-10-02,Massachusetts,Medicare,2022/05/12
+P104799,Jessica,Evans,Female,1984-06-14,Michigan,Medicaid,2022-05-13
+P104801,Patricia,Miller,Female,23-Nov-1961,NY,Medicare,2022-05-14
+P104806,Priya,Graves ,F,1953/01/18,Texas,Medicare,2022-05-14
+P104810,Maria,Wilson,female,1964-08-20,Colorado,Private,"May 16, 2022"
+P104813,Andrew,Ramirez,MALE,1966/07/15,Pennsylvania,Medicaid,19-May-2022
+P104816,Timothy,Myers,Male,1964/07/16,MA,Self-Pay,2022/05/20
+P104821,Stephanie,Cunningham,FEMALE,1969-07-19,NH,self-pay,2022-05-20
+P104826,Bernice,Flores,Female,"Aug 20, 1933",MA,Medicare,"May 20, 2022"
+P104834,Anthony,Carter,Male,1953-05-05,SD,Medicare,2022-05-21
+P104835,Nicole,Gray,Female,1957-04-05,arizona,Medicare,25-May-2022
+P107046,Betty,Hicks,F,1947-05-10,California,Medicare,2024-08-10
+P104843,Lori,Sparks,female,1963/11/11,GA,Private,2022/05/26
+P104845, Alan,Curtis,m,1951-01-23,Texas,Medicare,2022-05-26
+P104847,Raymond,Ortega,Male,1946-09-17,AL,Medicare,2022-05-26
+P104210,Randall,Williams,Male,1992-08-22,Washington,PRIVATE,2021-10-20
+P104848,Wendy,Chen,Female,"January 1, 1953",Virginia,Medicare,2022-05-26
+P104853,Sheila,Cantrell,F,1979/02/05,mo,Private,2022/05/27
+P104856,Rachel,Novak,Female,2001-01-23,Washington,Medicaid,2022-05-30
+P104861,barbara,Miller,Female,1950/02/03,Maryland,Medicare,2022-05-30
+P104863,Maria,Garcia,F,1971-09-03,SC,Self-Pay,2022-06-02
+P104864,Patrick,Finley,Male,1953-02-01,AR,Medicare,2022-06-07
+P104868,Danielle,shepherd,Female,1984-11-20,Texas,private,"June 8, 2022"
+P104875,Wei,aguilar,M,"Oct 11, 1977",ca,Self-Pay,2022-06-10
+P104879,Elizabeth,Singleton,FEMALE,2000-07-03,ILLINOIS,Medicaid,2022-06-10
+P104886,Lisa,Bennett,Female,1973-02-06,new york,Medicaid,2022-06-10
+P104894,VICTORIA,Mcclure,FEMALE,1991-11-22,New York,TRICARE,2022-06-16
+P104895,Margaret,walker,Female,1943-09-17,oh,Medicare,2022-06-18
+P104899,Kimberly,Waller,F,"February 16, 1955",Nebraska,Medicare,2022-06-20
+P104904,Mary,crawford,Female,"Jan 24, 1955",Texas,Medicare,2022-06-21
+P104909,  Brittany,Stevens,Female,1984/12/11,Texas,Medicaid,2022/06/21
+P104915,Reginald,Silva,Male,"December 5, 1964",New York,Self Pay,2022-06-23
+P104917,Renee,Fisher,N/A,1967/12/31,Colorado,Private,2022/06/24
+P104923,Kyle,Smith,M,1987-09-20,Pennsylvania,private,2022-06-24
+P104931,Karen,miranda,Female,1960-08-28,Tennessee,MEDICARE,2022-06-28
+P104936,Emily,Allen,Female,"Mar 01, 2004",Georgia,Private,29-Jun-2022
+P104944,Andre,Jennings,Male,1958-08-23,South Carolina,Medicare,"Jun 29, 2022"
+P104944,Andre,Jennings,Male,1958-08-23,South Carolina,Medicare,"Jun 29, 2022"
+P104949,Shaun,Jones,Male,"Sep 01, 1991",Virginia,,2022-06-30
+P104956,Helen,Graham,Female,1951-04-21,Arizona,Medicare,2022-07-01
+P104957,Tanya,Lopez,Female,1978-01-12,SOUTH CAROLINA,Medicaid,2022-07-01
+P101867,DYLAN,Aguirre  ,Male,"April 16, 1986",CT,Tricare,"Sep 01, 2019"
+P104960,Chad,Pratt,,1970/01/17,CA,Medicaid,2022-07-02
+P104965,John,Scott,M,1956/02/08,Colorado,Medicare,2022-07-02
+P104967,Christopher,COLEMAN,Male,1971/09/09,Colorado,Private,2022/07/03
+P104971,Kevin,Melendez,Male,"May 28, 1956",California,Medicare,2022-07-04
+P104972,Daniel,Howell,M,"September 15, 1964",LA,Private,2022/07/05
+P104973,Natalie,Mendoza,F,1967-07-15,Idaho,Private,2022-07-05
+P104976,MICHELLE,Anderson,female,1978-10-17,NC,Private,06-Jul-2022
+P104980,Dorothy,Rogers,FEMALE,1944-01-04,Colorado,Medicare ,2022-07-08
+P104981,Tracey,Stone,Female,1940-02-25,california,Medicare,"Jul 11, 2022"
+P104982,Judith,White,Female,1939-06-11,Washington,,2022-07-11
+P104985,Laura,Marshall,Female,25-May-1962,OK,Medicaid,2022-07-14
+P108393,Howard,Thomas,MALE,1946/10/12,Unknown,Medicare,2026-05-18
+P104992,Teresa,coleman,Female,1962-08-28,Illinois,Private,2022-07-16
+P105000,Robert ,Golden,Male,1943-02-12,SC,Medicare,2022-07-18
+P105001,Kimberly,George,Female,1953-09-11,New York,,2022-07-19
+P105008,CODY,Ramirez,male,1966-11-28,Pennsylvania,self-pay,2022-07-21
+P105009,MONICA,Ortiz,FEMALE,1974-03-06,California,Private,2022-07-25
+P105010,SHARON,Miller,Female,"September 16, 1961",n/a,Medicare,2022-07-26
+P105012,Taylor,THOMAS,F,"Nov 16, 1997",ia,Private,28-Jul-2022
+P105015,Sarah,White,Female,15-Apr-2002,California,Medicaid,2022/07/29
+P105023,terrence,Mcneil,M,1976-10-27,Arkansas,Self Pay,2022/08/01
+P105029,Alice,Owen,Female,1952-09-01,Arizona,Medicare,2022/08/03
+P105030,Darryl,Hughes,Male,1963-08-08, Michigan,Medicaid,2022-08-04
+P105036, RONALD,Oneal,Male,1947-02-11,VIRGINIA,Medicare,2022-08-05
+P105039,Anjali,Smith,female,1957-04-22,Illinois,Medicare,"August 7, 2022"
+P105046,Regina,Cole,Female,1942-01-08,N/A,Medicare,2022-08-08
+P105054,Mark,Miller,Male,1953-06-25,Pennsylvania,SELF PAY,2022-08-08
+P105056,Michelle,Hanson,Female,1958-03-23,Tennessee,Private,15-Aug-2022
+P101320,Lisa,Morrison,FEMALE,05-Jun-1969,Massachusetts,Private,2019-03-08
+P105057,Kiara,Mata,Female,"February 14, 1978",Connecticut,Medicare,"Aug 15, 2022"
+P105065,Brandon,Marshall,Male,2000-04-15,Missouri,Self-Pay,2022/08/17
+P105067,James,Scott,Male,1945-04-13,,Medicare,17-Aug-2022
+P105068,erica,Patterson,Female,1997-08-23,North Carolina,Private Insurance,2022-08-19
+P105071,maria,Walker,F,"Nov 23, 1977",TX,Medicaid,2022-08-25
+P105077,Marilyn,owen,Female,1974-12-26,Florida,Private,2022-08-26
+P105080,Linda,Powell,f,1977-12-16,Illinois,Private,2022/08/28
+P105084,Noah,Colon,Male,"April 18, 1983",Indiana,Medicaid,2022-08-29
+P105089,John,Greene,Male,1947-11-05,Texas,Medicare,2022-08-31
+P105092,Marvin,CARTER,Male,"January 16, 1940",New Jersey,Medicare,2022-09-01
+P105095,Sydney,Lambert,Female,1998/01/19,Arizona,,2022-09-01
+P105097,Wei,Kramer,M,"March 30, 1979",New Hampshire,Private,2022-09-03
+P105103,Brittany,Fowler,Female,1993-12-17,Mississippi,PRIVATE,2022-09-04
+P105110,Chad,Perez,Male,08-Jun-1954,oklahoma,MEDICARE,2022-09-05
+P105114,Renee,Goodwin,F,1980-05-10,Florida,Private,2022-09-05
+P105120,Randy,Vargas,Male,Unknown,Washington,Medicaid,2022-09-06
+P105121,TERESA,Christian,Female,22-Sep-1986,Florida,Private,2022-09-06
+P105124,Helen,Parks,Female,1949-10-08,Oklahoma,Medicare,"September 8, 2022"
+P105131,Logan,Evans,Male,"Aug 06, 1999",UT,Medicaid,2022-09-12
+P105136,Denise,BURCH,Female ,1975-04-14,Arkansas,Private,2022/09/15
+P105138,Wendy,Wolf,Female,1971-01-09,Massachusetts,Medicaid,2022-09-16
+P105144,Jessica,Brown,Female,1943-07-14,Texas,medicare,2022/09/20
+P105152,Miguel,Anderson,Male,1956-11-21,South Carolina,medicare,2022-09-20
+P105160,Barbara,Elliott,Female,1967-02-03,Pennsylvania,Medicaid,2022-09-23
+P105168,David,Caldwell,Male,1978-01-22,Tennessee,Self-Pay,2022-09-23
+P101100,Ryan,Walls,Male,1990-01-24,Ohio,Private,2019/01/09
+P105171,Samantha,Brewer,Female,Unknown,PA,Medicare,2022-09-24
+P105174,Elizabeth,Cole,,N/A,New York,Private Insurance,26-Sep-2022
+P104976,MICHELLE,Anderson,female,1978-10-17,NC,Private,06-Jul-2022
+P105181,Betty,Douglas-Obrien,Female,1945-01-11,New York,Medicaid,
+P105184,Robin,Ortiz,f,1970-03-03,Wyoming,Private ,2022-09-29
+P105192,Daniel,FISHER,Male ,1972/03/15,Tennessee,Medicare ,2022/09/30
+P105199,Robin,Mcdonald,F,27-Jul-1975,nc,Private,2022-09-30
+P105202,jenny,Baker,F,1968-10-07,tx,Self-Pay,2022-10-01
+P105206,Javier,Shepard,M,1961-08-17,Kentucky,Medicaid ,2022/10/04
+P105212,John,Stark,Male,1958-12-11,NC,,2022-10-05
+P105217, Christine,Stewart,Female,"February 14, 1987",Missouri,,2022-10-09
+P105222,Nicholas,Davis,male,1983-07-25,Florida,PRIVATE,13-Oct-2022
+P105222,Nicholas,Davis,male,1983-07-25,Florida,PRIVATE,13-Oct-2022
+P105227,Justin,Cooley,MALE,"Apr 06, 1994",New Mexico,MEDICAID,13-Oct-2022
+P105230,Deborah,Brown,Female,1960-12-04,WA,MEDICARE,2022-10-15
+P105237,Alejandra,Roberts,Female,1986-03-15,ca,Self-Pay,17-Oct-2022
+P105241,Melissa,Wheeler,Female,1963-12-24,NJ,Medicaid,2022/10/19
+P105246,Sierra,Harris,Female,1960-12-20,Kentucky,Private ,2022-10-21
+P105247,Mary,  Daniels,Female,"Mar 19, 1932",Texas,Medicare,2022-10-24
+P105253,Grace,davis,Female ,1991-01-23,CA,Private,"Oct 25, 2022"
+P105254,Linda,Knight,Female,1957-01-02,New York,Medicare,"Oct 25, 2022"
+P105262,Victoria,fisher,Female,"October 29, 1998",IN,Medicaid,2022/10/26
+P105266,Norma,Nelson,Female,,ny,Medicare,2022-10-26
+P105274,Doris,Cannon,Female,1936-08-22,Iowa,Medicare,"Oct 27, 2022"
+P105276,Lisa,Allen,female,1960-05-12,NULL,medicare,28-Oct-2022
+P105277,Jean,Armstrong,Female,31-May-1944,Pennsylvania,Medicare,2022-11-04
+P105284,Rose,Suarez,Female,"Dec 25, 1938",RI,Medicare,"Nov 05, 2022"
+P105285, Frances,Williams,Female,1948-05-28,Florida,Medicare,2022/11/05
+P105289,Christine,Morris,Female,"November 16, 1971",New York,Private,2022-11-11
+P105294,Robert,  Hunt,,1959/07/19,North Carolina,Private,2022-11-14
+P105297,Brittany,Brooks,F,1948-02-08,Alabama,medicare,2022-11-14
+P105297,Brittany,Brooks,F,1948-02-08,Alabama,medicare,2022-11-14
+P105299,Jessica,Pugh,Female,"Jun 01, 1993",Maryland,Private,15-Nov-2022
+P105301,Isaiah,Harris,M,"March 21, 1996",NY,self-pay,2022-11-17
+P105308,Kimberly,wilson,F,"October 21, 1979",FLORIDA,Self-Pay,2022-11-17
+P105315,,Kennedy,Female,1961-09-07,Georgia,Medicare,2022/11/18
+P105317,PAULA,Lee  ,Female ,1953-10-27,Florida,Medicare,2022-11-21
+P105321,Tonya,Crawford,Female,1959-05-02,Kansas,Medicare ,2022-11-22
+P105327,James,Allen,Male,1943-12-19,ca,Medicare,2022/11/22
+P105333,dorothy,Hunter-Rodgers,F,1928-09-30,New York,Medicare,"Nov 24, 2022"
+P105335,Patricia,Mcneil,Female,1940-01-10,Washington,Tricare,2022/11/24
+P105342,Norma,Solis,Female,1948-12-07,Florida,Private Insurance,2022-11-25
+P101521,Christine,Dougherty,Female,"May 13, 1997",North Carolina,Private,2019-05-03
+P105348,Helen,Zamora,F,1944-04-06,Pennsylvania,Medicare,2022/11/27
+P105348,Helen,Zamora,F,1944-04-06,Pennsylvania,Medicare,2022/11/27
+P105351,Deborah,Huff,Female,1953-08-23,Indiana,Medicare,2022-11-27
+P105359,Lisa,Bright,F,1936-10-05,Indiana,Medicare ,2022/11/28
+P105367,Donna,Hunt,F,1951-08-28,New York,Medicare,2022-11-29
+P105373,Morgan,Moore,F,1959/01/06,PA,Medicare,2022-11-29
+P105380,Scott,Lopez,Male,1965-03-05,Minnesota,Private,2022-11-30
+P105386,  Leticia,Travis,F,1976-08-10,NY,private,"December 5, 2022"
+P105387,Deborah,Holland,female,"May 1, 2004",Pennsylvania,Medicaid,2022/12/08
+P105393,Benjamin,TURNER,Male,23-Mar-1987,IA,Private Insurance,09-Dec-2022
+P105396,Brittany,Phillips,Female,1992-09-10,Texas,Tricare,2022-12-10
+P105401,susan,Davis,F,1965-03-23,Michigan,Private,2022-12-12
+P105409,Gary,Rich,Male,1961-07-31,West Virginia,Medicare,2022-12-12
+P105417,Ruth,sullivan,Female,1949-03-01,New Jersey,Medicaid,2022-12-15
+P105420,Emily,Miller,F,1990-10-01,NULL,Private,"December 16, 2022"
+P105421,Alejandra,Bullock,F,1978-11-10,CA,Self-Pay,2022/12/19
+P105426,Daryl,Miles,Male,1957-01-03,,Medicare,2022-12-20
+P105434,Gabriela,Love,Female,1987-02-09,South Carolina,Medicaid,20-Dec-2022
+P105437,Emily,Hull,Female,1980-09-01,Missouri,Private,2022-12-20
+P105440,Kayla,Williams, Female,1987-05-11,ks,Private,2022-12-24
+P105440,Kayla,Williams, Female,1987-05-11,ks,Private,2022-12-24
+P105441,David,Stevens,Male,1979-09-21,North Carolina,Private,2022-12-25
+P105447,madison,Pitts,Female,02-Oct-1996,TX ,Private,25-Dec-2022
+P105453,James,Acosta,Male,08-Nov-1928,Arkansas,Medicare,2022-12-29
+P105460,Allen,Marquez,Male,1957-01-11,Missouri,Medicare,2022-12-30
+P105465,Martha,Nguyen,Female,11-Dec-1947,TN,MEDICAID,2023-01-01
+P105470,Gabriela,Jones,Female,1993-09-18,Kentucky,Medicaid,"January 4, 2023"
+P105477,diane,Levy,Female,1954-01-30,Texas,Private,2023-01-04
+P105483,Deborah,Benson,Female,1963-08-26,Illinois,Private,04-Jan-2023
+P105491,Cynthia,Robertson,Female,1981/04/16,Massachusetts,Private Insurance,n/a
+P105496,Samantha,Huber,Female,1999-05-16,Texas,Private,2023-01-05
+P105500,Joshua,Chavez,m,1997/01/04,California,Private,N/A
+P105505,MICHAEL,Perry,Male,16-Dec-1960,GA,Medicare,2023-01-06
+P105508,Carol,Davis,Female,21-Mar-1944,tennessee,medicare,"Jan 11, 2023"
+P102224,Larry,Weber,Male,"February 4, 1957",Hawaii,Medicare,2019-12-13
+P105516,Andrea,Hubbard,Female,16-Jan-1965,Arizona,PRIVATE,2023-01-12
+P105523,Nicholas,Anderson,Male,1964-04-30,Florida,Private,12-Jan-2023
+P105528,Tina,Fitzgerald,Female,1957-07-31,California,Medicare,2023-01-12
+P105531,Nancy,Hudson,FEMALE,1973/01/21,MO ,self-pay,2023-01-12
+P108562,Mary,Dawson,Female,1982-03-07,  Oklahoma,Medicaid,2026-07-20
+P105538,James,Taylor,Male,1952-04-04,Louisiana,Medicare,2023-01-13
+P105542,Teresa,Spencer,F,24-Jun-1965,Arizona,Medicaid,16-Jan-2023
+P105548,Unknown,Rollins,M,1992-05-19,Utah,Private,2023-01-18
+P105551,Donna,Welch,Female ,1958-10-08,Minnesota,Medicare,2023-01-18
+P105553,Brian ,Bond,Male,"Nov 12, 1963",Wisconsin,Private,"January 20, 2023"
+P105555,Maria,Berger,Female,1974-12-21,NC,Private,2023-01-23
+P105562,Kimberly,NULL,Female,04-Feb-1955,Texas,Medicare,
+P105564,Zoe,Torres,F,1993-02-09,Texas,Private,2023/01/26
+P105569,Kevin,Palmer,Male,"Jan 28, 1965",Pennsylvania,Self-Pay,"January 30, 2023"
+P105569,Kevin,Palmer,Male,"Jan 28, 1965",Pennsylvania,Self-Pay,"January 30, 2023"
+P105576,Aaron,Walter,Male,1984-05-18,,Private,2023/02/01
+P105581,Megan,Lane,Female,1989-12-28,Minnesota,N/A,2023-02-02
+P105583,Ryan,JONES,Male ,1991-07-02,Illinois,Medicaid,2023-02-06
+P105591,Elizabeth,Cox,Female,1988/11/05,Tennessee,MEDICAID,10-Feb-2023
+P105594,Maria,Pruitt,Female,1971-05-04,Florida,Private,2023-02-11
+P105598,Dorothy,Williamson,FEMALE,1940-04-14,South Dakota,medicare,
+P105600,William,Bass,male,"Jun 30, 1957",Ohio,N/A,2023-02-15
+P105604,daniela,Bright,Female,1955/02/17,New York,Medicare,"Feb 15, 2023"
+P105609,Shelby,Love,F,1992/03/18,CA,Private ,"Feb 17, 2023"
+P105617,Nichole,Miller,Female,1966-05-24,VA,Self-Pay,2023-02-17
+P105621,Priya,Clark,Female,"Mar 15, 1953",Louisiana,Private,2023-02-20
+P105629,Marie,Hill,Female,"Jan 12, 1961",AK,Medicare,2023-02-20
+P105635, Timothy,West,M,1967-03-15,Texas,Medicare,2023-02-21
+P105636,Kiara,Newman,Female,1990-11-20,Ohio,Private,2023-02-22
+P105638,Jeffrey,Le,Male,24-Jan-1963,texas,Private,2023-02-23
+P105640,Michael,GREEN,Male,1967-02-03,OHIO,Medicare,2023/02/27
+P105641,Michael,Harris,male,1979-08-22,Florida,Medicaid,2023-03-01
+P105644,Denise,Miller,Female,1960-07-20,Florida,Medicare,2023-03-03
+P105645,  Suzanne,Bradshaw,Female,"August 11, 1956",Nevada,Medicare,2023-03-05
+P105650,Lawrence,Jordan,Male,1951-01-24,Tennessee,Medcare,2023-03-06
+P105652,Craig,Jackson,Male,13-Sep-1940,New York,Medicare,2023/03/06
+P105653,Sandra,Cunningham,F,1937-04-08,Minnesota ,,2023-03-06
+P105654,Dorothy,D'Angelo,female,1939-08-27,New York,,2023-03-07
+P105660,Teresa,Gonzalez,Female,1979-11-28,California,Medicaid,08-Mar-2023
+P105668,George,Quinn,M,"Jan 19, 1940",Texas,Medicare,2023-03-09
+P105675,Maurice,Shaw,M,"July 6, 1974",Missouri,Medicaid,"March 9, 2023"
+P105677,Priya,torres,female,1980-03-23,Ohio,Private,2023-03-09
+P105679,Monica,Holder,Female,1964/02/05,Georgia,Medicaid,"Mar 10, 2023"
+P105683,Christine,walker,Female,1954-02-28,New York,Medicare,2023-03-10
+P105686,Morgan,Cruz,female,1984/09/18,Ohio,Private,13-Mar-2023
+P105689,Carol,DUNN,Female,1946-07-14,California,Medicaid,NaN
+P105696,Randy,Frey,Male,1976-11-24,Indiana,PRIVATE,2023/03/14
+P105698,Lisa,Everett  ,Female,"May 23, 1971",Texas,Private,17-Mar-2023
+P105700,Deborah,Kelly,Female,"Aug 06, 1964",CA,Self Pay,2023-03-17
+P105706,Juan,Wright,,1962-02-25,Texas,Private,2023-03-18
+P105710,Destiny,Davila,Female,1989/06/21,Texas,Private,2023-03-20
+P105718,Heather,Strickland,Female,1968-07-24,Hawaii,Private,2023-03-21
+P105719,Mariana, Wade,F,"Sep 06, 1987",FLORIDA,Private,"Mar 22, 2023"
+P105725,Thuy,Mcintosh,Female,"October 30, 1997",IL,Self-Pay,26-Mar-2023
+P105726,,Thornton,Female,1990-02-21,Illinois,Private,28-Mar-2023
+P105729,ELIZABETH,Johnson,Female,1985-10-13,California,Private,2023/03/28
+P105730,Angela,Reid,female,"November 1, 1979",Florida  ,Medicaid,2023/03/31
+P105732,Terrence,EDWARDS,Male,1991-08-19,IL,Medicaid,2023-04-06
+P105738,Lisa,Palmer,female,1953-01-27,Michigan,Medicare,07-Apr-2023
+P105742,Ashley,Johnson,Female,1997-05-16,Florida,Medicaid ,2023-04-10
+P105743,Raven,Campbell,f,"October 24, 1967", California,Private,2023-04-11
+P105749,MARIA,Montgomery,Female,1961-09-02,New York,Medicaid,2023-04-12
+P105757,Nancy,Simmons,female,1944-11-21,Tennessee,Medicare,2023-04-15
+P105758,Melissa,Wade,F,1954-06-25,Nevada,Medicare,2023/04/15
+P105762,Brian  ,Coleman,Male,"Aug 15, 1980",Arizona,Medicare,16-Apr-2023
+P105763,Cynthia,Sloan,Female,1969-05-10,Oklahoma ,Private,2023-04-19
+P105771,Leonard,Medina,Male,1950/12/08,Virginia,Medicare,2023-04-19
+P105776,Karen,Church,Female,"Sep 21, 1954",Washington,Medicare,2023-04-19
+P105780,Walter,Cooper,Male,1946-07-22,  Texas,Medicare,2023-04-19
+P105786,Patricia ,Martinez,Female,1934-05-11,Georgia,Medicare,20-Apr-2023
+P105788,Rose,Caldwell,Female,1975-01-16,CA,Private,21-Apr-2023
+P105792,Betty,MUNOZ,F,1978-11-29,Pennsylvania,Private,2023-04-26
+P105800,Jeffrey,Lynn,male,1954-09-21,LA ,Medicare,27-Apr-2023
+P105805,Carlos,Ward,Male,1981/01/04,Virginia,Self-Pay,2023-05-05
+P105812,Andre,Martin,,"Aug 09, 1981",ga,private,2023-05-09
+P105817,Melissa,,Female,"Apr 30, 1982",WI,Private,"May 09, 2023"
+P105823,Alice,Walker,F,1952-09-02,Tennessee,Private,2023-05-10
+P105831,Samantha,Perez,F,1984-07-17,Virginia,Private,"May 10, 2023"
+P105838,George,bailey,Male,1940-11-25,Florida,Private,2023-05-10
+P105840,George,Mccann,M,1930-01-22,Washington,Medicare,2023-05-11
+P105843,John,Hampton,Male,"Dec 05, 1948",Illinois,Medicare ,2023-05-16
+P105848,Clarence,Benson,Male,1947-07-13,New Jersey,Medicare,2023/05/16
+P105852,Jeffrey,Cook,Male,1979-03-17,WA,Private,2023-05-17
+P105854,Kimberly,Gibson,Female,1978/09/07,Massachusetts,Medicaid,2023/05/18
+P105855,Jessica,Hernandez,Female,1993-06-27,Kentucky,Medicaid,2023-05-21
+P105862,Doris,Hanna,,1951-09-03,GA ,NULL,2023-05-22
+P105869,Gabriel,walker,MALE,1999-03-31,California,Private,2023-05-23
+P105870,Amanda,Anderson,Female,"Sep 14, 2000",Illinois,Medicaid,"May 23, 2023"
+P105872,Suzanne,Henderson,Female,1955-12-20,north carolina,Medicare,2023/05/26
+P105876,Andrew,Obrien,Male,1973-11-05,California,Private,2023/05/29
+P105880,Zoe,Hunt,Female,1983/04/02,Florida,Self Pay,2023-05-29
+P105884,Anthony,Mccullough,Male,"March 5, 1977",OH,Tricare,2023/05/29
+P105886,Steven,Hamilton,Male,1965-07-27,Georgia,Private,2023-05-31
+P105890,Betty,Merritt,Female,,Kansas,Medicare,"June 2, 2023"
+P105894,Judith,Trevino,Female,1952-02-28,Mississippi,Medicare,2023-06-06
+P105901,Betty,Conrad,Female,"November 18, 1936",New Jersey  ,N/A,2023/06/07
+P105902,Veronica,JONES,F,-,KY,Private,2023/06/08
+P105908, Dorothy,Myers,f,1945-07-10,Florida,Private,2023-06-08
+P105913,Marilyn,Page,Female,1972-03-11,California,Private,2023-06-08
+P105919,Nancy,Shaw,Female,17-Apr-1947,New York,Private,2023/06/09
+P105927,Aaron,Hess,M,1936-02-11,fl,Medicare,"Jun 12, 2023"
+P105930,Helen,Perez,Female,1965-05-01,NY,Private,2023-06-15
+P105932,Megan,Carlson,FEMALE,1958-10-01,washington,Medicare,2023-06-16
+P105933,Jaime,Howe,F,1952-11-16,Michigan,Medicare,2023/06/20
+P105935,JESSICA,Rodriguez,Female,1969-12-07,Florida,Medicaid,2023-06-20
+P105939,stephen,Salazar,Male,1954-12-16,California,Private,2023-06-21
+P105940,Jessica,Chang,NaN,1983-03-27,N/A,Self Pay,2023-06-22
+P105945,Julie,perez,female,1973-09-04,Texas,private,"Jun 22, 2023"
+P105950,Rebecca,Johnson,F,1969/03/28,Illinois,Private,2023-06-22
+P105951,Pamela,,Female,N/A,South Carolina,Private,"Jun 23, 2023"
+P105959,Javier,Moon,Male,18-Oct-1960,North Carolina,Medicare,2023-06-23
+P105964,Ralph,Soto,m,"June 13, 1948",CT,Medicare,25-Jun-2023
+P105969,mark,Oliver,Male,1962-05-18,Texas,Medicare,2023/06/28
+P105973,Zachary,Garza,Male,1990-06-07,Pennsylvania,Private,2023-06-29
+P105975,Joe,Jackson,Male,"Oct 06, 1956",IL,Private,2023-07-03
+P105980,Warren,Johnson,Male,1973-02-01,California,Tricare,2023-07-08
+P105981,Matthew,Clay,M,1970-02-13,NULL,Private,2023/07/10
+P105987,Miguel,Hopkins,male,1974/05/17,arkansas,Private,"Jul 10, 2023"
+P105992,Linda,Powell,Female,1978/01/24,FL,Self-Pay,"Jul 12, 2023"
+P105999,Jose,Campbell,Male,1952-08-06,ga,Medicare,2023-07-13
+P106007,timothy,Butler,Male,1981-07-12,Arizona,Private,14-Jul-2023
+P106010,karen,Lewis,Female,1974-10-13,New York,Medicaid,19-Jul-2023
+P106013,Eric,Johnson,Male,1978-02-22,Illinois,Self-Pay,2023-07-20
+P106016,Carol,Dickerson,Female,1932-02-02,California,Medicare,2023-07-25
+P106022,Donald,Rowe,Male,1939-03-13,IA ,Private Insurance,"Jul 27, 2023"
+P106025,Mark,Riley,Male,1977/12/25,CA,-,"July 27, 2023"
+P106033,Kayla,Bowen,FEMALE,04-May-1983,Indiana,Private,2023-07-27
+P106035,Susan,Thomas,Female,1976-06-09,ne,Private,2023-08-01
+P107608,Patrick,Landry,Male,"Mar 07, 1966",Texas,Private,2025-04-09
+P106037,Gary,Garcia,Male,1981-04-07,Maryland,Medicaid,2023-08-02
+P106044,Donald,Wheeler,Male,1945-06-27,CA,Medicare,2023/08/04
+P106047,Melissa,Hansen,Female,1982-09-05,Missouri,Medicaid,2023/08/04
+P106049,Veronica,Christian,Female,13-Aug-1978,North Carolina,Private,2023-08-05
+P106051,Kenneth,Watts,MALE,1938-08-29,ARIZONA,Medicare,2023-08-08
+P106053,Anthony,Daniel,Male,1972-10-13,MD,private,2023-08-10
+P106057,Andrea,  Zavala,F,1979-01-30,Indiana,Private,"Aug 11, 2023"
+P106060,Howard,Turner,Male,1966/10/02,Texas,Private,2023-08-15
+P106063,Deborah,fischer,Female,1965/12/14,TN,tricare,17-Aug-2023
+P106071,Helen,Thomas,F,1942-04-18,AR,Tricare,2023/08/18
+P106073,Raymond,Martin,Male,1937/05/25,Tennessee,Medicare,2023-08-18
+P106079,Virginia,Sparks,Female,1937-05-15,Missouri,Private,2023-08-18
+P106085,Robert,Brown,Male,1950-06-24,South Dakota,Medicare,2023-08-21
+P106089,Robert,Mclean,Male,1983-07-10,ca,Self-Pay,2023-08-21
+P106092,Jonathan,Cuevas,M,1997-01-01,KY,Private,2023-08-21
+P106095,David,Villarreal,Male,1967-04-05,South Carolina,Self-Pay,2023-08-23
+P106097,Haley,Cole,Female,2003-07-23,Texas  ,Private Insurance,2023-08-23
+P106105,Natalie,Parker,Female,1986-08-18,Indiana,Medicaid,2023-08-25
+P106112,Clarence,Chung,Male ,17-Dec-1951,Virginia,Medicare,"Aug 25, 2023"
+P106113,David,Williams,male,1962-02-12,MN,MEDICAID,2023-08-27
+P106116,Ryan,Gregory, Male,1988-08-06,Alabama,Private,"Aug 29, 2023"
+P106123,Gregory,Maldonado,Male,1962/06/25,IL ,Medicaid,2023-09-01
+P106128,Sandra,BUTLER,Female,1953-07-05,IL,medicare,
+P106133,Barbara,Martinez,Female ,1948-02-03,GA,Medicare,2023-09-06
+P106139,Steven,Horne,MALE,1961/12/27,Illinois,Medicaid,2023-09-07
+P106147,Randy,Jenkins,male,20-Feb-1961,Michigan,Tricare,2023-09-08
+P106151,Wendy,Smith,Female,1958/04/04,Iowa,Medicare,08-Sep-2023
+P106155,Willie,Chang,Male,1965-02-23,Texas,Medicaid,2023/09/08
+P106160,JUSTIN,Preston,male,1996-04-03,Indiana,self-pay,2023-09-11
+P106162,Ruth,Jensen,Female,1943-09-24,LA,Private,2023/09/11
+P106166,Betty,MALDONADO,Female,1933-03-08,WI,Medicare,2023-09-12
+P106168,Donald,Smith,Male,1980-07-29,California,PRIVATE,2023-09-14
+P106173,Shawn,Atkins,Male,"Sep 29, 1954",Georgia,Medicare,2023/09/16
+P106177,Richard,Carter,Male,1980-07-14,Unknown,medicaid,2023-09-18
+P106183,Chelsea,Nguyen,FEMALE,"March 12, 1998",FLORIDA,Private,2023-09-18
+P106184,Jordan,GEORGE,M,1997-12-15,TX,Private,2023-09-19
+P106189,Kelly,FUENTES,Female,22-Nov-1980,Illinois,Private,2023-09-19
+P106190,Zoe,Dennis,Female,1983/12/21,VIRGINIA,private,2023-09-19
+P106192,Stephen,Schmidt,Male,1963-01-09,CO,Medicare,2023-09-21
+P106193,Melinda,Patterson,female,"Jan 07, 1950",Ohio,Medicare,2023-09-21
+P103392,Debra,black,Female,1967-02-01,PA,Medicaid,2021-02-24
+P106195,Cynthia,Saunders,Female,1979/01/30,California,PRIVATE,2023-09-27
+P106202,Frances,Ortega,Female,1946-02-23,Colorado,private,27-Sep-2023
+P106210,Patricia,Kelly,Female,1950-12-10,Minnesota,Private,2023-09-28
+P106217,Julie,Gray,Female,1955-06-26,florida,Medicare,"September 29, 2023"
+P106224,Betty,WILLIAMS,Female,1952-10-30,Idaho,Medicare,2023-10-03
+P106226,Larry,Flores,Male,1976-07-30,Tennessee,N/A,2023-10-03
+P106231,Jodi,Watts,Female,1953-08-11,TX,NULL,2023-10-06
+P106235,James,MITCHELL,Male,1946-06-05,SC,,06-Oct-2023
+P106243, Paula,Poole,Female,1982/10/17,Colorado,Private,"Oct 08, 2023"
+P106246,Mary,Villegas,NULL,1951-07-01,TN ,Medicare,2023-10-13
+P106250,Gabriela,Taylor,Female,1959-08-03,California,Medicare,"October 13, 2023"
+P106257,Roger,martinez,MALE,1950-11-25,New York,Medicare,2023-10-13
+P106258,Lori,Barry,Female,Unknown,Ohio,Medicaid,2023-10-14
+P106263,Linda,Solomon,F,1962-04-30,California,Medicaid,2023-10-14
+P106271,William,SMITH,Male,1946-01-26, Ohio,Medicare,16-Oct-2023
+P106272,Marvin,Mitchell,M,1945-04-28,NC,Medicare ,2023-10-17
+P106276,Frances,Williams,F,1928-02-08,Connecticut,PRIVATE,2023-10-19
+P106277,Audrey,Gutierrez,Female,"September 28, 1964",Connecticut,Private Insurance,2023-10-21
+P106278,William,Skinner,Male,"Aug 18, 1948",Texas,Private Insurance,2023-10-24
+P106286,Ralph,Bishop,Male,1939-01-26,illinois,Medicare,2023-10-25
+P106290,Linda,Powers,Female,1979/05/29,North Carolina,TRICARE,2023/10/26
+P106295,Susan,Monroe  ,Female,1969-03-12,Idaho,Medicaid,2023-10-27
+P106296,Laura,Ibarra,Female,12-Mar-1979,CA,Private,2023-10-29
+P106304,Terrence,Weaver,male,1964-08-23,Louisiana,Private,31-Oct-2023
+P106308,Randy,Thomas,Male,1958/01/17,PA,Medicare,01-Nov-2023
+P106313,Betty,Pena,Female,"Sep 18, 1941",California,Medicare,2023-11-02
+P106321,Keith,Thompson,Male,"December 5, 1973",Washington,,2023/11/02
+P100702,Ernest,Kramer,Male,1952-02-07,Georgia,Medicare,16-Aug-2018
+P106326,Courtney,Cole,Female,2002-08-20,,Private ,"Nov 03, 2023"
+P106327,Kim,Hale,Female,1945/09/15, Arizona,Medicare,2023-11-03
+P106331,ANDREW,Morton,male,1983-10-29,Louisiana, Private,2023-11-06
+P106335,GREGORY,Ryan,Male,1980/04/08,Mississippi,Private,2023-11-06
+P106343,Ricardo,Gonzalez,Male,18-Sep-1968,Florida,Medicaid,2023-11-07
+P106346, Jean,Bailey,F,1942/10/30,Texas,medicare,2023-11-11
+P106348,Joshua,Hayes,Male,1985-03-23,Alabama ,Private,2023-11-18
+P106356,Hannah,Berry,FEMALE,1983/04/17,Florida,TRICARE,22-Nov-2023
+P106358,N/A,Ball-Miller,F,1982-08-22,Alabama,Private,29-Nov-2023
+P106365,Andrew,Russell,Male,1999-11-23,WA,Private,2023/12/01
+P106370,RUTH,Lopez,female,1945-08-03,NY,Medicare ,2023-12-01
+P106371,Kevin,Carpenter,M,"January 23, 1965",TENNESSEE,,2023-12-01
+P106376,Jessica,Peterson,f,1988-06-16,Arizona,Private,2023-12-04
+P106383, Robin,Torres,Female,1954-03-13,oh,Private,2023-12-05
+P106391,Daniel,Smith,M,1949-08-20,Florida,Medicare,"Dec 11, 2023"
+P106399,Sally,HAMILTON,Female,1927-11-14,Florida,Unknown,2023-12-14
+P106407,  Ryan,Jackson,Male,1983-09-28,Georgia,Medicaid,2023-12-15
+P106414,TRACY,Howard,FEMALE,1959-03-30,Louisiana,Private,2023-12-17
+P106415,Emily,King,Female,1975-11-15,Ohio,Private,2023-12-18
+P106420,Madison,Sweeney,F,1956/03/11,GA,Medicare,2023/12/18
+P106425,Karen,Waters-Parrish,Female,1971-07-18,California,Private,2023-12-19
+P106430,Alexis,Harris,Female,1987-01-08,Kentucky,Medicaid,21-Dec-2023
+P106436,Mary,Graves,Female,19-Dec-1938,Texas,Medicare,2023/12/22
+P106438,Mary,Bryant,Female,17-Jul-1937,Virginia,Medicare,2023-12-22
+P106442,Latonya,Stafford,Female,"Nov 20, 1965",Texas,Self Pay,2023-12-23
+P106443,Paula,Santos,Female,1958-08-01,Alabama,Medicare ,2023-12-25
+P106444,Patrick,Butler,M,1994-10-25,New York,Private,2023-12-28
+P106449,kayla,Lopez,female,1955-11-03,Florida,Medicare,"Dec 28, 2023"
+P106454,Jeffrey,Ruiz,Male,15-Mar-1955,NJ,MEDICARE,2023-12-29
+P106456,Kimberly,  Sanders,Female,1954/02/16,CA,Medicare,2023-12-29
+P106461,Mark,Harper,Male,1970-06-20,Maryland,Private,2024-01-01
+P106467,Regina,Moore,Female,"Aug 29, 1959",Oklahoma,Medicare,2024-01-01
+P106475,STEVEN,Escobar,Male,1980-05-02,Louisiana,Medicaid,"Jan 01, 2024"
+P106478,KIARA,Hawkins,Female,1984-01-03,Arizona,NULL,03-Jan-2024
+P106479,Erik,MASSEY,M,1990-05-30,Louisiana,private,2024-01-05
+P106485,Mary,Brown,Female,2000-04-27,Michigan,Private,2024-01-05
+P106492,Earl,Gray-Moore, Male,1948-08-09,CA,Medicare,2024-01-07
+P106496,Sarah,Mendez,Female,1983-05-29,California,PRIVATE,2024-01-07
+P106498,Brian,Mitchell,Male,1956-04-17,MA,MEDICARE,2024-01-08
+P106501,Nicole,Smith,Female,1993-06-04,Connecticut,Private,"Jan 09, 2024"
+P106504,Rosa,Johnson,Female,"May 24, 1936",New York,Medicare,"Jan 11, 2024"
+P106511,Michael,Meadows,Male,"August 9, 1966",California,Private,2024-01-11
+P106514,Jean,Hoover,F,16-Jun-1950,Ohio,Private,NULL
+P106518,Jorge,Wheeler,Male,1966-07-10, Colorado,Medicaid,2024-01-15
+P106525,Susan,Cain,Female,1965-07-14,CA,Private,2024-01-16
+P106532,  CHRISTINE,Williams,Female,30-Jun-1973,NY,self-pay,NULL
+P106537,Margaret,Caldwell,Female,1950-03-29,CA,Medicare,"Jan 17, 2024"
+P106540,charles,Jenkins,Male,,FL,Medicare,2024/01/18
+P106544,Lisa,bradley,Female,1956-07-31,Vermont,Medicare,2024-01-19
+P106549,Deborah,Ramos,Female,1956-09-27,Texas,Medicare,2024-01-19
+P106555,Kimberly,Chavez,Female,1980-02-27,PA,Private,2024-01-19
+P106558,Kristin,curtis,Female,"Sep 04, 1974",Vermont,Private,2024-01-22
+P106563,Kiara,nunez,Female,"December 8, 1999",va,Private,2024/01/25
+P106567,Jordan,Williams,MALE,1986-12-27,PENNSYLVANIA,medicaid,2024-01-26
+P106572,Karen,Lopez,Female,"January 23, 1958",Texas,Medicare,2024-01-29
+P106578,Julie,Klein,Female,1970-08-10,TX,Medicaid,2024/01/29
+P106580,Joel,Howard,Male,1981-08-14,Texas,Private,2024-02-08
+P106587,James,Avila,M,1950-01-12,Ohio,Medicare,09-Feb-2024
+P106593,Amanda,Alvarado ,Female,1995-01-11,Oregon,private,2024-02-09
+P106594,Linda,Rogers,Female,1943-12-17,Nevada,Medicaid,14-Feb-2024
+P106599,Gabriela,Miller,f,1997/09/22,Georgia,Private,2024-02-14
+P106607,Denise,Payne,Female,1959-09-19,Idaho,Private,2024-02-15
+P106615,Emily,Mclaughlin,Female,1999-04-26,California,Medicaid,2024-02-18
+P106622,Carol,Silva,Female ,11-Apr-1952,georgia,Medicare,2024-02-21
+P106626,Ashley,Thomas,Female,1996-03-08,Alabama,Private,2024-02-22
+P106629,Reginald,LOPEZ,Male,"Nov 18, 1954",NaN,Private,2024-02-23
+P106634,Evelyn,Huang,Female,18-Feb-1928,KANSAS,Medicare,2024-02-26
+P106637,Megan,Allen,Female,1995/01/18,Pennsylvania,private,26-Feb-2024
+P106645,Daniel,Clark,Male,1970-05-20,Nevada,Private Insurance,2024-02-27
+P106652,Patrick,Williams,M,1981-03-21,CALIFORNIA,Private,2024/02/29
+P106654,Jessica,Johnson,Female,"Nov 04, 2005",North Carolina,Self-Pay,2024-02-29
+P106655,Keith,Fuller,MALE,"September 14, 1956",Massachusetts,Medicare,2024-03-01
+P106663, Tracy,Lindsey,Female,12-Jun-1983,New York,Tricare,2024-03-02
+P106669,Emily,Dixon,Female,1993-02-07,California,Private Insurance,2024-03-04
+P106677,Angela,Jenkins,Female,1966-05-06,ne,Private,2024-03-07
+P106685,Monica,simon,Female,"Apr 20, 1981",GA,N/A,2024/03/08
+P106690,Zachary,Thornton,M,"Mar 25, 2002",Florida,Medicaid,2024-03-14
+P106691,Brittany,ramirez,Female,1991-04-09,TX,SELF PAY,"March 14, 2024"
+P106694,Virginia,Kelly,FEMALE,1938-03-06,PENNSYLVANIA,Medicare,2024-03-15
+P106696,Alexis,Weaver,Female,"July 31, 1998",New Jersey,NULL,2024-03-15
+P106701, Diego,Perez,Male,09-Jun-1998,Pennsylvania,Private,15-Mar-2024
+P106705,David,Thomas,Male,1964/07/29,alaska,Self-Pay,"Mar 15, 2024"
+P106712,Betty,Jones,Female,1951-04-19,MS,Medicare,2024-03-18
+P106718,Michelle,Shelton,Female,1979/06/02,Virginia,Medicaid,2024-03-25
+P106723,PEGGY,Dennis,female,1937/11/02,Massachusetts,Medicare,2024/03/28
+P106731,Gary,Juarez,Male,1955-12-23,Oregon,MEDICARE,2024-03-31
+P106734,Wei,Simmons,Male,1972-06-06,NEW YORK,Private,01-Apr-2024
+P106738,Joseph,Miller,Male,1958/12/15,  Kentucky,MEDICARE,2024-04-08
+P106744,Zoe,Reilly,F,1991-01-07,TX,Private,2024-04-10
+P106745,DOUGLAS,Morgan,Male,1954-08-13,FL,Medicare,"Apr 10, 2024"
+P106749,Jacob,Stewart,Male,2004-08-19,Wisconsin,Private,2024-04-11
+P106751,Daniel,Reed,Male,1957-11-29,Texas,Private,"Apr 12, 2024"
+P106752,DEBORAH,jacobs,Female,1955-10-09,Maryland,Medicare,15-Apr-2024
+P106758,Elizabeth,Bridges,Female,2004-05-10,Texas,NaN,2024-04-16
+P106761,EMILY,Miller,Female,26-Mar-1957,Pennsylvania,Medicare,2024-04-16
+P106769,daniel,Smith,M,18-Dec-1956,  Texas,Medicare,2024-04-18
+P106772,Judith,Rubio,Female,1945/05/31,Georgia,medicare,2024-04-18
+P106779,Kiara,Garza,Female,1975-12-06,tx,Private,2024/04/19
+P106781,anthony,Sawyer,M,N/A,Missouri,Medicare,"Apr 19, 2024"
+P106783,Constance,Sutton,Female,1954-11-13,Georgia,Medicare,2024-04-24
+P106790,Dorothy,Kelley,F,1941-07-10,California,Medicare,2024-04-25
+P106795,Nicole,Johnson,F,2002-11-04,Oregon,private,2024-04-26
+P106796,Sonia,Smith,F,1960-04-15,,Medicaid,2024-04-26
+P106797,Latonya,Price,Female,1977-06-05,IL,Private,30-Apr-2024
+P106801,Brian,Medina,Male,,California,Medicare,2024-05-02
+P106806,Joseph,Bonilla,Male,21-Nov-1975,CA,N/A,
+P106814,Joshua,Hamilton,Male,"February 4, 1997",OH ,Private,2024-05-08
+P106821,Vernon,Moore,Male,1947-02-25,KS,Medicare,13-May-2024
+P106828,Raymond,Willis,male,1949-04-01,New York,Private,2024/05/16
+P106835,Kimberly,hardy,F,1962-10-18,N/A,Private,2024-05-18
+P106840,Stanley,Lewis,Male,"December 27, 1935",California,medicare,2024-05-18
+P106848,Heather,  Potter,Female,18-Mar-1981,Washington,Private,"May 21, 2024"
+P106855,haley,Walters,F,1993/12/05,Massachusetts,N/A,2024-05-23
+P106857,Emily,Schroeder,Female,19-Nov-1984,CA,Medicaid,24-May-2024
+P106863,Ashley,Miller,Female,05-Sep-1997,Massachusetts,Private,24-May-2024
+P106871,Elijah,Perez,MALE,"Feb 25, 1983",South Carolina,Medicare,2024/05/25
+P106876,Carol ,Jacobson,Female,03-Oct-1938,Texas,Medicare,2024-05-28
+P106882,Donald,Foster,M,1942-10-28,WV,MEDICARE,2024-05-31
+P106884,Jeffrey,Gomez,M,1961/06/26,AZ,medicare,"Jun 01, 2024"
+P106885,Morgan ,Stevens-Lynch,Female,1987/09/03,Texas,Private,2024-06-03
+P106888,  Regina,Strickland,Female,"May 19, 2001",VA,SelfPay,2024-06-04
+P106891,Jessica,,f,1983-10-22,New York,Private,05-Jun-2024
+P106894,Arjun,Mathews,Male ,"Jul 06, 1989",California,PRIVATE,2024-06-08
+P106896,Scott,James,Male,1960-12-30,Georgia,Medicare,2024-06-09
+P106904,Brittany,Delgado,Female,2002-03-29,KS ,Self Pay,"June 10, 2024"
+P106907,ALEXANDER,Hobbs,Male,NULL,SC,Medicare,2024-06-10
+P106911,Morgan,Hunter,F,1990-08-22,South Carolina,Private,2024-06-20
+P106917,Russell,Gonzales,Male,30-Jun-1982,Michigan,Private,"June 21, 2024"
+P106919,Theresa,Adams,Female ,1946-03-16,n/a,Medicare,2024-06-21
+P106927,Destiny,Combs,N/A,2005-01-17,GA,Self-Pay,2024-06-21
+P106930,JEFFREY  ,Davis,Male,1954-05-29,NY,medicare,2024-06-21
+P106937,Elizabeth,Mason,Female,1983-10-04,Pennsylvania,Medicare,28-Jun-2024
+P102031,Samuel,Brown,M,1994-08-30,Arizona,PRIVATE,2019-10-17
+P106939,Austin,Bass ,Male,1965-08-19,NEBRASKA,Private Insurance,2024/06/28
+P106939,Austin,Bass ,Male,1965-08-19,NEBRASKA,Private Insurance,2024/06/28
+P106943,Nicholas,Murphy,Male,1993-04-10,New York,Self Pay,"Jun 30, 2024"
+P106948,Kayla,Farley,Female,1992-06-17,Oklahoma,Private,2024-07-04
+P106955,Benjamin,Schmidt,Male,1998-08-21,Texas,Private,2024-07-04
+P106961,Christine,Young,F,"July 9, 1974",Oklahoma,Medicaid,2024/07/06
+P106969,megan,miller,F,1948-03-12,New Mexico,Medicaid,"Jul 10, 2024"
+P106977,Jeffrey,jones,Male,11-Aug-2000,Wisconsin,Medicaid,2024-07-11
+P106979,Kenneth,Rogers,Male,1927-12-01,Wisconsin,Medicare,
+P106982,Tara,Clark,Female,1969/07/12,Texas,Private,Unknown
+P106983,Thomas,Wood,Male,"February 2, 1936",FL,Private,2024/07/12
+P106986,Rachel,Griffin,Female,1993-10-08,Missouri,Private,2024-07-14
+P106990,Joshua,Bishop,Male,1984-04-23,Virginia,Private,"Jul 18, 2024"
+P106994,Crystal,Schultz,Female ,"July 9, 1957",Missouri,Medicare,2024-07-19
+P107002,Susan,Mitchell ,Female,1957-10-24,NJ,Medicare,2024-07-19
+P107005,Samantha,Arroyo,Female,,Virginia,Private,2024-07-25
+P107008,EMILY,Flores, Female,1984-08-06,New Jersey,Medicare,2024-07-25
+P107010,raymond,Snyder, Male,1947-08-05,Massachusetts,Medicare,"Jul 25, 2024"
+P107016,Peggy,Nash,F,1948-04-04,California,Private,2024/08/01
+P107018,Jacob,Davenport,Male,1991-11-11,california,Private,02-Aug-2024
+P107025,John,Silva,Male,1937-09-26,New Mexico,Medicare,2024-08-02
+P107027,Philip,Douglas  ,Male,13-May-1957,California,Private,05-Aug-2024
+P107030,n/a,Green,FEMALE,1953-12-23,Arizona,Medicare,2024/08/05
+P107035,Linda,Johnson,FEMALE,1975-06-12,CA,Private,2024-08-08
+P107039,Michelle,Moore,F,1961-02-12,MA,Medicare,2024-08-09
+P107046,Betty,Hicks,F,1947-05-10,California,Medicare,2024-08-10
+P107049,Marvin,Davis,M,1946-03-11,Arkansas,Medicare,11-Aug-2024
+P107056,Barbara,Davis,Female,1952-02-12,Arizona,MEDICARE,2024-08-12
+P107063,Larry,Smith,Male,1969/06/11,TENNESSEE,Medicare,2024-08-13
+P107071,Mark,Melton,Male,1960-09-22,NEW YORK,Medicare,2024-08-13
+P107076,Stephanie,Morgan,Female,1961-10-06,California,MEDICARE,2024-08-15
+P107081,jessica,Kim,,1988-11-19,Texas,Private,16-Aug-2024
+P107086,STEPHEN,Erickson,M,1971-04-26,Texas,Medicaid,2024-08-20
+P107090,Linda,Miller,Female,"Apr 17, 1978",Missouri,Private,2024-08-22
+P102597,Latonya,Rollins,Female,1970-06-19,West Virginia,Medicaid,2020-05-01
+P107094,James,mack,Male,"November 3, 2003",Colorado,Private,2024/08/25
+P107099,Gerald,mullen,Male,1944-07-12,California,Medicare,2024-08-26
+P107106,Jordan,Lawrence,M,1930-12-04,Florida,Medicare,2024-08-27
+P107113,Veronica,Weaver,Female,22-Aug-1969,texas,medicaid,2024-08-28
+P107115,Linda,Lee,Female,1971-10-26,Texas,Private,2024-08-29
+P107123,Gina,Cook,F,1971-06-30,Missouri,Private,2024-08-31
+P107127,Dorothy,Nguyen,F,1940-10-14,Florida,Medicare,2024-09-02
+P107129,Harold,Hensley,Male,1960-03-28,Massachusetts,Medicare,2024-09-03
+P107131,Tammy,Williams,female,14-Aug-1981,Utah,Private,
+P107138,Gerald,Medina-Berry,Male,1947-12-28,CA,Medicaid,2024-09-05
+P107145,Kyle,Cohen,Male,1983-09-07,Kentucky,Private,"September 13, 2024"
+P107149,Nathan,Collins,Male,1962-07-19,Pennsylvania,TRICARE,2024-09-14
+P107152,Samantha,Morales,F,03-Feb-1986,Georgia,Private,2024-09-17
+P107154,Jennifer,Mason,Female,"May 21, 1957",Utah,Medicare,"September 18, 2024"
+P107159,robert,Butler,Male,1935/01/16,Texas,Medicare,2024-09-24
+P107167,Rosa,Martinez,Female,1940-04-13,Indiana,Medicare,2024-09-25
+P107172,Jeffrey,Holland,Male,1966/05/13,Illinois,Private,25-Sep-2024
+P107179,Deborah,Jordan,Female,"Nov 03, 1967",Florida,Private,"Sep 26, 2024"
+P107185,Brittany,Kennedy,Female,NULL,California,Private,"Sep 27, 2024"
+P107189,Jeffrey,Hernandez,Male,"December 29, 1967",Connecticut,Private,27-Sep-2024
+P107194,Samuel,Carter,Male,2002-11-02,Arkansas,Self-Pay,"Sep 29, 2024"
+P107199,Michelle,Thomas,Female,1980/08/18,texas,Medicare,2024/10/03
+P107205,patricia,Johnson,Female,"November 14, 1942",Texas,medicare,2024-10-10
+P107213,Amber,Hill,Female,"Mar 02, 1933",Texas,Medicare,2024-10-13
+P107217,Kimberly,Nelson,Female,1946-04-04,Missouri,Medicare,2024/10/15
+P107225,Eleanor,Avila,FEMALE,1952/10/08,Arizona,Medicare,"Oct 16, 2024"
+P107230,Julie,Dickerson,Female,"Mar 28, 1971",Maryland,Private,2024-10-18
+P107237,Michael,Stein,male,1955-06-23,Georgia,private,"October 23, 2024"
+P107241,Latonya,Walters,Female,1954-05-03,Texas,Medicare,27-Oct-2024
+P107244,Tammy,Stout,Female,"Nov 25, 1957",Ohio,Medicare,2024/10/30
+P107245,Douglas,Joseph-Cardenas,Male,1963-09-08,KS,Medicaid ,2024-11-01
+P107246,Lisa,Brown,Female,1957-05-13,CA,Medicare,2024/11/03
+P107252,Derrick,brandt,Male,1978-08-14,texas,Private,04-Nov-2024
+P107259,JOSHUA,Rivera,Male,"Sep 23, 1992",Michigan,Private,2024-11-05
+P107266,morgan,Burke,F,1991/01/10,Virginia,Private,2024-11-10
+P107268,Todd,Bailey,Male,"September 14, 1965",New York,Self-Pay,2024-11-14
+P107274,Angela,Richards,NULL,1981-01-13,TN,MEDICARE,2024-11-14
+P107280,Mitchell,Thomas,Male,"Dec 12, 1963",TX,private,15-Nov-2024
+P107282,CHEYENNE,Winters,Female,1965-08-20,Alabama,Private,15-Nov-2024
+P107284,Patricia,Kramer,Female,"Oct 03, 1947",Texas,Medicare,2024-11-17
+P107285,Liam,Hahn,Male,"Feb 14, 1995",Arizona,Private,2024-11-20
+P107291,Renee,Smith,FEMALE,1953/07/30,Texas,PRIVATE,"Nov 20, 2024"
+P107295,Steven,jefferson,Male,1945-05-16,michigan,Medicare,21-Nov-2024
+P107302,Craig,Mueller,Male,1997-05-29,MO,Private,"November 21, 2024"
+P107303,ronald,Sanchez,m,1945/03/23,CA,Medicare,2024-11-22
+P107311,William,Glass,Male,20-Apr-1962,Virginia,Private,2024-11-23
+P107316,Brittany,Powers,F,2006-07-24,KS,Tricare,2024-11-23
+P107322,Gary,Martin,male,1967-06-10,Wyoming,Private,2024-11-24
+P107323,Harold,Duarte,Male,1936-08-09,GA,Medicare,"November 28, 2024"
+P107331,Kelly,Juarez,Female,1999/04/07,WI,Private,04-Dec-2024
+P107336,Arthur,Turner,Male,1940/06/25,California,Medicaid,2024-12-05
+P107338,Jeffrey,Yang,Male,"May 21, 1959",il,N/A,2024-12-09
+P107340,Paula,Price,F,"August 15, 1972",Colorado,Tricare,2024-12-12
+P107345,Jacob,Smith,MALE,1963-06-14,SC,Private Insurance,2024/12/12
+P107349,,Bell,Male,2005-11-10,AZ,Medicare,2024-12-16
+P107349,,Bell,Male,2005-11-10,AZ,Medicare,2024-12-16
+P107355,George,Rodriguez,Male,1947-10-12,FL,Medicare,17-Dec-2024
+P107361,Caitlin,Cook,Female,1986-08-06,NC,Medicaid,"Dec 17, 2024"
+P107367,Caleb,STOKES,Male,1978-02-06,ca,Medicaid,2024/12/18
+P107369,Timothy,Carter,Male,"June 26, 1979",California,Private,2024-12-20
+P107371,Jeremy,cochran,Male,"December 5, 1953",New Jersey,Medicare,2024-12-22
+P107379,Constance,Roberts,Female,"Nov 04, 1949",VA,Medicare,2024-12-24
+P107382,James,Owens,m,1947-01-19,Arkansas,Tricare,2024-12-24
+P107388,Megan,Martinez,Female,"August 15, 1994",CA,Medicaid,2024-12-25
+P107395,Tamara,Jennings,Female,1987-08-21,Colorado,Private,2024-12-25
+P107400,David,Cross,Male,1965-11-26,North Carolina,Medicaid,2024-12-30
+P107406,Gregory,Nguyen,male,"Oct 28, 1972",New York,Medicaid,2024-12-30
+P104662,Roger  ,Erickson,Male,1949-11-22,Pennsylvania,Medicare,2022/03/29
+P107409,David,Chavez,Male,1963/03/27,Florida,Private,2024-12-30
+P107414,Chelsea,Perry,f,16-Jul-1972,Nevada,Medicaid,NULL
+P107418,Ryan,Freeman,MALE,"April 19, 1995",NH,Medicaid,2025-01-03
+P107426,Eric,Jensen-Logan,Male,"May 08, 1953",Florida,MEDICARE,2025/01/03
+P107428,andrea,gay,Female,1987-09-10, Texas,tricare,2025-01-06
+P107430,Donald,Love,Male,1957-09-11,PA,Medicare,2025-01-07
+P107438,Michael,Mcpherson  ,Male,14-May-1955,california,Medicare,2025-01-07
+P107445,John,gallegos,Male,1947-02-14,Texas,Medicare,"January 10, 2025"
+P107447,Teresa,Jones,Female,"Sep 24, 1974",Maryland,private,2025/01/13
+P107453,Samantha,Smith,Female,2003-08-29,Florida,Private ,2025-01-14
+P107454,Frank,Coleman,Male,1948-04-16,New York,Medicare,"Jan 16, 2025"
+P107461,Paula,Newton,Female,1959-08-01,CA,Medicare,2025-01-16
+P107465,Edward,avery,Male,"August 23, 1961",KY,Medicare,2025-01-24
+P107470,Javier,Lopez,M,1966-10-02,,Medicaid,2025-01-28
+P105776,Karen,Church,Female,"Sep 21, 1954",Washington,Medicare,2023-04-19
+P107473,Randy,Bartlett,Male,1957-01-16,North Carolina,Medicare,2025-01-29
+P107475,Lisa,RODRIGUEZ,Female,1984-04-04,NC,Medicaid,2025-01-31
+P107478,Robin,Chaney,f,1957-03-02,MN,Medicare,2025/02/05
+P107483,Norman,Carr,Male,1948-04-29,Maryland,Medicare,"February 11, 2025"
+P107485,Michelle,Barnes,Female,14-May-1965,California,Private Insurance,12-Feb-2025
+P107491,Lisa,Jackson,Female,n/a,Alabama,medicaid,2025-02-13
+P107492,Hannah,Campbell,FEMALE,2004-01-05,washington,Private,2025-02-14
+P107493,Robert,Potter,Male ,1974-11-25,ID,Self-Pay,2025-02-19
+P107494,Jeffrey,NGUYEN-JAMES,Male,1977-02-08,MD,private,2025-02-20
+P107500,Danielle,Hull,Female,"Mar 15, 1958",California,self-pay,"Feb 21, 2025"
+P107506,Timothy,Ward,Male,1966-04-30,California,Self-Pay,2025-02-24
+P100297,Tyler,Harris,Male,"August 22, 1987",California,Private,2018-04-04
+P107514,Monica,Simmons,Female,"May 26, 1964",OH,Medicaid,27-Feb-2025
+P107522,Susan,Lopez,Female,1958-07-21,Washington,TRICARE,2025-02-27
+P107529,Melissa,Black, Female,1980-06-20,new mexico,Medicaid,2025/03/05
+P107536,Thomas,Francis,Male,1961-08-27,Pennsylvania,Medicare,07-Mar-2025
+P107539,Virginia,bell,Female,04-Feb-1951,FL,Medicare,07-Mar-2025
+P107539,Virginia,bell,Female,04-Feb-1951,FL,Medicare,07-Mar-2025
+P107541,Chelsea,Roberts,Female,14-Aug-2002,VA,Private,2025/03/07
+P107546,Karen,HUGHES,F,1962-10-31,Arkansas,Medicaid,2025-03-12
+P107554,Jeffrey,Wilson,Male ,1965-10-16,Georgia,Private,
+P107561,Carmen,Fisher,Female,1941-08-10,tx,Private,2025-03-20
+P107565,David,Brown,MALE,14-Jan-1980,Mississippi,Medicaid,"Mar 24, 2025"
+P107573,PATRICK,Hayes,Male,1953-11-27,California,Medicaid,"March 30, 2025"
+P107576,Susan,Smith,Female,"July 28, 1953",Arizona,medicare,2025/03/31
+P107580,Claudia,Smith,Female,"May 29, 1951",Connecticut,MEDICARE,2025-04-01
+P107588,Alejandra,Gardner,Female,1983-02-22,New Jersey,Medicaid,2025-04-03
+P107594,Christina,MEADOWS,Female,1976-08-13,SC,Medicaid,2025-04-04
+P107602,George,Green,Male,1946/01/24,Idaho,medicare,2025-04-08
+P107608,Patrick,Landry,Male,"Mar 07, 1966",Texas,Private,2025-04-09
+P107613,Maxine,Parker,Female ,,California,Medicare,2025-04-10
+P107621,Sheri,Johnson,Female,25-Mar-1987,Indiana,TRICARE,2025-04-11
+P107622,Erin,Rodriguez,Female,1953/10/23,California,Medicare,2025-04-13
+P107630,David,Figueroa,Male,2000-02-21,AR,Self Pay,2025-04-17
+P107636,Steven,Hughes,Male,1958-01-19,FLORIDA,Medicare,20-Apr-2025
+P107640,Mary ,mitchell,female,1938-07-13,Texas,Medicare,
+P107648,Mary,Rivas,F,1943-10-15,texas,Medicare,2025-04-28
+P107655,mary,Knight,FEMALE,1952-02-24,Wisconsin,Private,2025-04-30
+P107660,Andrew,Hodges-Flores,Male,1996-05-11,AR,Private,2025/05/07
+P107667,Hannah,kelly,Female,1983-07-02,Wisconsin,TRICARE,2025-05-08
+P107670,Karen,Kelly,Female,"Feb 06, 1974",New Jersey,Self Pay,"May 09, 2025"
+P107676,Terrence,Campbell,N/A,12-May-1975,TX,-,"May 09, 2025"
+P107683,Sarah,Collins,Female,23-Oct-2000,Texas,Tricare,2025/05/09
+P107684,Rose,Rodriguez-Davis,Female,1960-11-05,Oregon,Medicare,2025/05/09
+P107689,Rachel  ,Williams,female,1988-11-28,New Hampshire,Private,2025-05-15
+P107697,Tyler,Vasquez,male,2000-01-14,Oklahoma,Private,"May 16, 2025"
+P107699,Gabriela,Thompson,Female,2002-02-15,California,Private,2025-05-16
+P107704,Lisa,Mclean,female,1978-08-09,New York,Medicaid,"May 19, 2025"
+P107707,Renee,Larson,Female,1956-09-14,Unknown,medicare,2025-05-20
+P107715,Robin,Torres,Female,1962-04-18,Tennessee,Medicaid,22-May-2025
+P107719,Marjorie,Maxwell,female,1940-01-22,Michigan,Tricare,2025-05-23
+P107725,Lisa,Lawson,Female,1965-07-11,CA,medicare,2025-05-23
+P107729,Cody,Anderson,Male,2006/12/14,Ohio ,Private,2025/05/26
+P107734,Jason,Peters,Male,1970-03-05,Kansas,Private,2025-05-26
+P107742,Ruth,Vaughn,Female,"Oct 04, 1951",Florida,Private,2025-05-29
+P107749,Joyce,Harrison,Female,1943-07-10,AZ,Medicare,2025-05-30
+P107753,Ryan,Payne,M,1981/03/02,New Jersey,Private,2025-05-30
+P107760,Angela,Turner,Female,1953-05-05,Missouri,Medicare,2025-06-01
+P107761,Grace,Erickson,FEMALE,"January 26, 1993",Texas,Medicaid,"June 2, 2025"
+P107761,Grace,Erickson,FEMALE,"January 26, 1993",Texas,Medicaid,"June 2, 2025"
+P107768,Geraldine,Cline,Female,N/A,LA,Medicare,2025-06-08
+P107770,Brandon,Hill,Male,12-Sep-1950,Idaho,Medicare,11-Jun-2025
+P107778,Pamela,Malone,Female,1961-06-10,north carolina,Medicare,"June 12, 2025"
+P107786,Alejandra,Kim,female,1998/01/18,Louisiana,Medicaid,2025-06-15
+P107789,  Charles,Lee,NULL,1964-01-15,Texas,Self-Pay,2025-06-17
+P107793,Shawn,Castillo,Male,"Jan 13, 1961",Texas,Medicare,2025-06-19
+P107798,Zachary,Nelson,M,1999-05-20,TX,TRICARE,2025-06-22
+P107799,Randy,Cruz,Male,1971-03-04,Michigan,Medicare,2025-06-23
+P107806,Gloria,Mendoza  ,Female,"October 28, 1948",North Carolina,medicare,2025-06-24
+P107812,GERALD,mccarthy,Male,1956-09-20,Iowa ,Private,"Jun 26, 2025"
+P107815,Sean,Turner,Male,1965-03-24,California,Private,2025-06-27
+P107819,Mark,Woodward,male,1956-06-03,Texas,PRIVATE,2025-06-28
+P107825,Lori,Jackson,FEMALE,1956-02-19,Oregon,Medicare,2025-06-28
+P107832,Maxine,Johnson,Female,1949-06-04,Georgia,Medicare,2025-07-02
+P107833,Craig,,M,1959-03-29,KS,Medicare,2025-07-08
+P107839,melvin,Boyd,male,"August 18, 1963",Iowa,Medicare ,2025-07-08
+P107847,Nancy,Jones,Female,1945-08-04,,MEDICARE,2025-07-13
+P107855,Jose,Pollard,Male,1983-12-01,AL,Self Pay,2025-07-14
+P107861,Robin,Torres,F,1958-06-14,Tennessee,,"Jul 15, 2025"
+P107862,Mei,O'Connor,female,16-Oct-1970,LA,Private,"Jul 16, 2025"
+P107868,Angela,O'BRIEN,Female ,1966-05-29,Utah,Private,18-Jul-2025
+P107872,Kyle,Beck,Male,"Dec 28, 1995",NJ,Private Insurance,2025-07-18
+P107877,Bruce,Willis,Male,1969-03-15,Washington,Private,2025-07-18
+P107878,Dorothy,Smith,Female,1944-10-06,WA,Medicare,2025-07-21
+P107886,Karen,Campbell,Female,1958/12/22,Florida,MEDICARE,21-Jul-2025
+P107887,Brittany,Burton,female,1992/09/27,Texas,Private,2025-07-21
+P107893,Kevin,Roy,Male,"Dec 02, 1954",Florida,Medicare,2025-07-22
+P107899,Xavier,Kelly,,1971-06-16,Illinois,Private,"Jul 23, 2025"
+P107905,Sally,Walker,Female,1958-07-04,Nebraska,Medicare,23-Jul-2025
+P107907,Larry,Watkins,Male,1974-10-22,Michigan,Private,"July 24, 2025"
+P107908,Deborah,Daniel,F,NULL,Kentucky,Private,31-Jul-2025
+P107915,Emily,Walter,Female,2001-11-14,Tennessee,Private,2025-08-06
+P107922,Michael,Jackson,M,27-Jul-2007,New York,Private,06-Aug-2025
+P107929,Sean,Perez,Male,1967/06/09,Michigan,Private,2025-08-12
+P107932,Patrick,Mcintyre,M,1973-04-24,CA,Medicaid,2025/08/14
+P107935,Courtney,Sherman,Female,1991-02-13,California,SELF PAY,"Aug 14, 2025"
+P107939,Alejandra,JOHNSON,F,1988/12/14,New York,Private Insurance,2025-08-14
+P107942,Justin,Harris,Male,1987-06-04,Missouri,Private,2025-08-20
+P108166,Anthony,Johns,M,1975/03/28,,Medicaid,2026-01-06
+P107945,Janet,Vega,Female,N/A,Louisiana,Medicare,2025-08-25
+P107949,Arthur,Wilson,Male,09-Mar-1952,n/a,Medicare,"August 30, 2025"
+P107954,Kyle,Lam,Male,1994-02-21,MA,Medicaid,2025-08-31
+P107955,Matthew,Shepard,Male,"December 22, 1968", Georgia,Private,2025-09-03
+P107956,Frances,Kim,Female,1947-08-01,Kentucky,Medicare,2025/09/05
+P107962,Pamela,Cardenas,Female,09-Jul-1970,California,Medicaid,"Sep 11, 2025"
+P107967,mark,Harris,,1956-01-02,Florida,Medicare,2025-09-11
+P107972,Sean,Burns,Male,1934-08-04,New Hampshire,,2025-09-15
+P107978,Lawrence,Campbell,M,30-Sep-1942,California,Medicare,2025/09/19
+P107983,Bruce,Scott,M,1957-06-09,South Dakota,Medicare,20-Sep-2025
+P107988,Alexis,Ford,F,1959/06/29,North Carolina,Self-Pay,"Sep 25, 2025"
+P107992,Tracy,Martinez,Female,1970/07/18,California,N/A,2025-09-25
+P107995,Michael,Butler,Male,,Washington,NULL,2025/09/25
+P108002,Patrick,Morris,Male,1962-05-03,Washington,Private,2025/10/17
+P108004,Michelle  ,Acosta,female,"Dec 01, 1951",South Carolina,Medicare,"Oct 17, 2025"
+P108008,Jose,Mcdonald,Male,"October 16, 1961",NY,Medicare,"Oct 20, 2025"
+P108013,David,Reed,Male,1980-06-20,Ohio,Private,2025-10-22
+P108014,Caitlin,Henderson,Female,"Nov 22, 1983",Ohio,MEDICAID,2025-10-22
+P108015,NULL,Cook,F,1979/03/28,Kentucky,Private,2025-10-23
+P108016,Brittany,Carter,Female,1998-12-21,CO,PRIVATE,27-Oct-2025
+P108024,Ralph,  Hamilton,Male,1943-06-13,pa,Medicare,2025/10/28
+P108025,Mark,MCNEIL,Male,1966/09/07,CA,Private,"October 31, 2025"
+P106677,Angela,Jenkins,Female,1966-05-06,ne,Private,2024-03-07
+P108029,Julie,French,Female,1977-01-02,New York,Private,2025-11-01
+P108034,Tanya,Gonzales,Female,1980-01-27,New Hampshire,Medicare,2025-11-06
+P108036,Pamela,Williams,female,,NULL,Private Insurance,2025-11-08
+P108038,Brian,Davidson,Male,1962/08/24,Indiana,Self-Pay,2025-11-08
+P108045,Donna,Morris,female,1945-10-21,MN,Medicare,2025-11-11
+P108051,Tyler,Wright,Male,1995-01-13,Unknown,Private,2025-11-12
+P108054,Sharon,Bowman,f,1985-11-29,,Private,2025-11-13
+P108058,Alexander,Shelton,Male,"Apr 16, 2004",Colorado,Private,14-Nov-2025
+P108064,Courtney,Graham,N/A,2002-05-13,vt,Self Pay,2025-11-20
+P108065,Lisa  ,George,Female,1981-07-11,Texas,MEDICAID,21-Nov-2025
+P108066,Gary,Thompson,Male,1982-01-22,TN,Private,"Nov 24, 2025"
+P108074,noah,Velez,M,1996-05-21,or,Private,2025-11-27
+P108078,Marjorie,Clay,Female,1948-06-12,Texas,Medicare,2025-11-28
+P108082,Betty, GRIFFIN,Female,02-May-1961,Texas,Medicare,2025-12-01
+P108089,Karen,Jackson,Female,1975/04/22,OH,PRIVATE,2025-12-02
+P108092,Courtney,Ewing,Female,1986-12-05,California,Private,2025-12-04
+P108095,Angela,DeLuca,F,1976-01-14,Missouri,Private,2025/12/09
+P108097,Brittany,Taylor,Female,1958-06-04,Maine,Private,2025-12-15
+P108099,Stanley,Brown,male,1958-11-22,California,Medicaid,2025-12-16
+P108105,Deborah,Freeman,Female,"Jun 14, 1969",OH,Private,"December 24, 2025"
+P108111,Melissa,Walker,Female,1950-01-27,Florida,Medicare,2025/12/26
+P108113,Wendy,Mack,Female,1958-11-06,georgia,Medicare,"Dec 28, 2025"
+P108120,David,Baker,Male,23-Nov-1967,Indiana,Self Pay,2025/12/29
+P108121,Laura,Bryant,f,1947-12-31,North Carolina,Medicare,2025-12-29
+P108128,Mark,Williams,MALE,1980-09-01,North Dakota,Self-Pay,2025-12-30
+P108133,Kevin,WOOD,Male,1976-09-03,Missouri,Medicaid,2026/01/01
+P108136,Richard,,male,"August 23, 1947",Georgia,Medicare,2026-01-01
+P108144,Derrick,Flores-Ramirez,Male,1956/11/08,Texas,Medicare,2026-01-02
+P108146,Betty,Miller,Female,1949-12-24,OH,,2026-01-02
+P108150,Tanya,Garcia,F,1966-05-22,,Private,2026-01-02
+P108152,Michael,Franklin,Male,1954-11-24,California,Medicare,2026-01-03
+P108158,jessica,o'brien  ,female,"Apr 04, 1995",Pennsylvania,Private,2026-01-04
+P108166,Anthony,Johns,M,1975/03/28,,Medicaid,2026-01-06
+P108170,Rebecca,Gilbert,Female,2007-11-03,Georgia,Private,2026-01-08
+P108177,Sonia,BRAUN,Female,1958-06-08,New Jersey,Medicare,2026-01-09
+P108178,Stephen,Duarte,Male,1958/07/17,South Carolina,Medicare,2026-01-12
+P108181,Kayla,Lopez, Female,25-Dec-2005,Florida,Medicare,2026-01-15
+P108183,Deborah,Flores,Female,1982-09-09,michigan,Medicaid ,2026-01-16
+P108187,Jessica,Mckinney ,Female,1998-06-30,fl,Self-Pay,2026-01-23
+P108190,Judith,Owens,Female,"Jul 21, 1951",CA,N/A,2026-01-26
+P108195,Mary,Rojas,Female,1979-04-10,Pennsylvania,PRIVATE,2026-01-28
+P108197,Karen,Johnson,Female,1967-12-15,Indiana,Medicaid,2026-01-28
+P108200,Joseph,Wilson,M,1967/01/28,Wisconsin  ,Private,2026-01-29
+P108207,Tina,Wilson,Female,1956-07-03,va,Private,2026-01-29
+P108215,HUNTER,Martinez,Male,1984-10-06,Alabama,Self-Pay,"January 29, 2026"
+P108218,Michelle,Daugherty-Finley,Female,"December 29, 1979",New York,Private Insurance,2026/01/30
+P108220,Tanya,Brown,female,1980-12-08,Louisiana,Private,"February 5, 2026"
+P108221,Larry,MURPHY,Male,"Mar 29, 1964",Texas, Private,2026-02-06
+P108223,Gregory,Johnston,Male,1967-02-23,Nebraska,Private,2026-02-07
+P108231,  Valerie,Ross,Female,1980-02-17,IN,n/a,-
+P108236,Andrew,Schultz,Male,1990-04-19,VA,Self-Pay,2026-02-13
+P108241,Louis,Chavez,Male,1952-08-08,ma,medicare,2026-02-16
+P108244,Lauren,MARSHALL,female,1988-07-12,TX,Self-Pay,2026-02-18
+P108247,Brian,Warner,,1954-07-16,Massachusetts,Medicare,"Feb 20, 2026"
+P108252,Zachary,Perry,Male,NaN,NE,Medicaid,20-Feb-2026
+P108254,Ethan,Cardenas,Male,1985/09/16,IL,Self-Pay,2026-02-21
+P108257,Beverly,Kelly,Female,1941-12-01,MD,Medicare,2026-02-26
+P108260,Julie,Unknown,female,1964-05-31,Idaho,Self-Pay,2026-02-26
+P108262,Pamela,Cooper,Female,1986-11-05,ga,Tricare,"Feb 27, 2026"
+P108270,Aaliyah,Garcia,Female,1989/01/31,NY,Medicare ,2026-03-03
+P108274,Karen,Simmons,female,30-Jun-1969,NM,Private,2026-03-03
+P108281,Daniela,Hart,Female,2007-07-16,NEW YORK,Private,04-Mar-2026
+P108281,Daniela,Hart,Female,2007-07-16,NEW YORK,Private,04-Mar-2026
+P108284,Jessica,Harrell,Female,1991-01-20,Texas,Private,08-Mar-2026
+P108288,Jeffrey,Unknown,male,1974-12-15,CA,N/A,2026-03-09
+P108292,Abigail,Jackson,Female,N/A,Oregon,Private,2026-03-10
+P108298,Mary,Sexton,F,1950/11/19,Illinois,medicare,2026/03/11
+P108303,John,n/a,male,"Jul 30, 1950",California,Medicare,2026-03-12
+P108309,Elijah,Meyer,Male,31-May-1979,  Alabama,Medicaid,2026-03-18
+P108311,Kiara,Burns,Female,25-Apr-1987,LA,Private Insurance,2026-03-20
+P108312,Wendy,morris,f,"Aug 21, 1954",Washington,MEDICARE,"March 22, 2026"
+P108316,Terrence,White,Male,"July 29, 1975",Arkansas,Private,2026-03-25
+P108323,Michael,Mccall,,,TX,Medicare,2026-03-28
+P108326,Alejandro,Mccoy,Male,1989/01/18,Illinois,Private ,"April 1, 2026"
+P108327,Natalie,Garcia,Female,1993-12-05,Florida,Private,2026-04-02
+P108331,John,Walker,male,1953-01-17,North Carolina,Medicare,2026-04-03
+P108337,Natasha,Sanchez,F,1982-10-07,California,Self-Pay,2026/04/03
+P108341,Jeffrey,Evans,Male,13-Jul-1965,Oregon,Private,Unknown
+P108342,Sarah,MORRIS,Female,18-Feb-1958,California,Private Insurance,2026-04-14
+P108347,Brittany,Anderson,Female,1969-05-07,ca,Medicaid,2026/04/23
+P108350,Ashley,Bartlett,F,05-Jul-1956,Louisiana,Medicare,2026-04-29
+P108354,Linda,Reynolds,Female,1967-05-15,MI,N/A,"Apr 30, 2026"
+P108362,HELEN,Greene,F,1963-09-05,NY,private,01-May-2026
+P108364,Howard,Steele,M,"April 16, 1969",IN,NaN,2026-05-05
+P108372,Paul,Avila,Male,1985-06-27,Texas,Private,"May 7, 2026"
+P108375,Brandon,Chandler,Male,2004-06-07,FL,Private,2026-05-07
+P108378,Constance,Thompson,Female,1949-04-07,California,Medicare,2026-05-08
+P108384,Cody,Rodriguez,Male,1995-07-24,Florida,,2026-05-08
+P108385,Deborah,Ferguson,Female,1979-11-24,Maryland, Private,2026-05-08
+P108386,Brittany,Hernandez,Female,1982-08-29,Washington,Private,12-May-2026
+P108390,Arthur,Powell,Male,20-Sep-1965,Ohio,Medicaid,"May 12, 2026"
+P108393,Howard,Thomas,MALE,1946/10/12,Unknown,Medicare,2026-05-18
+P108400,Bruce,Jones-Andrade,Male,1955-09-17,Ohio,,2026-05-18
+P108402,Michelle,Smith,Female,1960-09-10,Ohio,Medicare,2026-05-19
+P108410,Lisa,Johnson,F,20-Feb-1963,OR ,Private,2026-05-20
+P108413,Sarah,Martinez,Female,1983-11-26,CA ,self-pay,2026/05/26
+P108417,Samantha,Browning,F,"March 1, 1987",N/A,Self-Pay,2026-05-27
+P108420,Daniel,Monroe,M,1976-12-22,Illinois,Self-Pay,2026-05-27
+P108426,Michelle,Miles,Female,1967-07-29,South Carolina,Private Insurance,"May 28, 2026"
+P108431,Tyler,Salinas,MALE,1996/06/05,Virginia,Medicaid,2026-05-29
+P108436,Margaret,Jackson,Female,1943/12/29,Minnesota,Medicare,2026-05-29
+P108442,Dorothy,Cooper,Female,1953-11-08,Alabama,Medicare,2026/06/01
+P108445,Kyle,Haynes,Male,1990/12/07,Ohio,private,2026-06-04
+P108449,Michael,merritt,Male,1951-07-15,AZ,medicare,2026-06-04
+P108454,Ethan,Allen,NULL,-,California,Private,2026-06-04
+P108460,Ashley,Mitchell,Female,08-Feb-1993,Kentucky,Medicaid,2026/06/10
+P108466,Wendy,Green,Female,1960-12-01,WA,Medicare,2026-06-10
+P108473,Eric,Roberts,Male,"Sep 12, 1961",California,Medicare,2026-06-12
+P108480,Jasmine,Key,Female,1939-10-22,Washington,medicare,2026-06-12
+P108482,Terrence,Ballard,male,1976-02-17,Maryland,Private,2026/06/18
+P108487,Teresa,Pittman,Female,1954-04-25,New York,Medicare,19-Jun-2026
+P108490,Elizabeth,Burns,Female,"Mar 27, 1997",North Carolina,Private,2026-06-19
+P108498,Marcus,WONG,Male,1974-02-03,Illinois,Private Insurance,2026-06-20
+P108500,Brittany,Mcgee,Female,"Mar 18, 1990",Vermont,Private,2026/06/24
+P108503,Robert,Allen,M,1957-12-24,Michigan,Medicare,2026/06/30
+P108509,Melissa,Watkins,Female,2006-10-20,Hawaii,PRIVATE,2026-06-30
+P108515,Tammy,Washington,Female,1956/11/13,Arizona,N/A,"Jul 02, 2026"
+P108522,Carmen,Davis, Female,1946-11-18,Mississippi,Medicare,02-Jul-2026
+P108528,James,Martin,Male,1946-07-22,,Medicare,03-Jul-2026
+P108531,jessica,Graves,Female ,1993-02-07,OHIO,Private,2026-07-03
+P108537,Danielle,Matthews,Female,N/A,Michigan,Medicare,"July 10, 2026"
+P108540,Justin,Gardner,M,1986-01-16,GA,Medicaid,"July 10, 2026"
+P108547,Angela,Evans,Female,1977-08-31,New York,Private,2026/07/13
+P108551,Nancy,Cunningham,Female,1926-12-13,Pennsylvania,Medicare,2026-07-14
+P108554,Shawn,Gomez,Male,1965/10/22,California,Private,2026-07-16
+P108556,,Oliver,Male,1947-07-05,Texas,Medicare,"Jul 17, 2026"
+P108562,Mary,Dawson,Female,1982-03-07,  Oklahoma,Medicaid,2026-07-20
+P108565,James,Richardson,Male,1950-08-03,LA,MEDICARE,2026-07-20
+P108571,melissa,Lawson,Female,1962-07-21,KENTUCKY,Medicaid,2026-07-22
+P108577,Luis,Hall,Male,"Sep 07, 1959",Arizona,MEDICARE,"Jul 24, 2026"
+P108585,Kenneth,Cameron,Male,1965-01-08,Arizona,Medicaid,2026-07-31
+P108587,Sarah,NULL,Female,1964-05-14,Nevada,tricare,2026-08-02
+P108591,LISA,Stuart,Female,1956-12-09,California,Medicare,2026-08-03
+P108593, denise,Ayala,FEMALE,1961/03/15,MARYLAND,PRIVATE,2026-08-08
+P108595,Marcus,Murphy,male,"August 31, 1977",Georgia,PRIVATE,2026-08-13
+P108595,Marcus,Murphy,male,"August 31, 1977",Georgia,PRIVATE,2026-08-13
+P108602,Christopher,Garcia,Male,1970-08-03,Florida,Medicaid,2026-08-18
+P108608,austin,Ramirez,Male,2001-12-17,Georgia,Private Insurance,2026-08-21
+P108609,Leonard,Jenkins,Male,1948-07-12,MARYLAND,Medicare,26-Aug-2026
+P108611,Linda,DAVIS,Female,1978-03-28,Washington,private,2026-08-31
+P105477,diane,Levy,Female,1954-01-30,Texas,Private,2023-01-04
+P108616,Robert,Morgan,Male,1955-03-10,Michigan,Medicare,2026/09/02
+P108620,Nancy,Nelson,Female,1954-10-15,New York,medicare,2026-09-13
+P108627,Brandon,Torres,Male,1996-03-09,NJ,Private,2026-09-14
+P108628,NANCY,Yoder,Female,"January 9, 1953",mn,Medicare,2026-09-15
+P108634,Mary,Evans,Female,1946-05-18,Ohio,Medicare,2026-09-24
+P108636,Brandon,Holmes,M,1958/06/21,Pennsylvania,Medicare,2026-09-28
+P108641,Andrew,Cherry,Male,"Apr 05, 2003",California,Medicaid,2026-09-29
+P108648,Jean,Morales,FEMALE,"Mar 26, 1945",California,Medicare,2026-09-29
+P108653,Jared,sullivan,Male,"May 31, 1989",wa,Private,2026-10-01
+P108657,Gabriela,Mejia,Female,19-Jan-1997,Florida,Private,2026-10-02
+P108658,ian,-,Male,"April 29, 1997",New York,PRIVATE,"Oct 08, 2026"
+P108664,Tracy,Davidson,F,1965-11-07,Maryland,Self-Pay,2026-10-11
+P108665,Paige,Chavez,Female,1994-09-09,Texas,Medicaid,2026-10-11
+P108672,  Gary,Johnson,M,30-Nov-1970,MN,private,"October 13, 2026"
+P108675,Ashley,Contreras,F,"June 3, 2000",OH,Medicad,2026-10-16
+P108316,Terrence,White,Male,"July 29, 1975",Arkansas,Private,2026-03-25
+P108678,Walter,Fernandez,Male ,NULL,Texas,MEDICARE,2026-10-16
+P108681,Priscilla,Baker,FEMALE,1982-07-08,Colorado,Private,2026/10/17
+P108686,Justin,GUTIERREZ,NaN,1998/09/14,New York,Medicaid,2026-10-19
+P108690,Joshua,Lopez,Male ,1981-07-10,New York,Medicaid,"October 20, 2026"
+P108692,Lillian,hoover-brewer,Female,09-Nov-1951,MO,private,2026-10-29
+P108700,Rachel,Thomas,F,2005-03-14,CA,Medicare,2026-10-30
+P108702,tina,Hill ,F,"October 7, 1972",Florida,Self-Pay,2026-10-30
+P108708,KAREN,James,Female,1955-12-28,pennsylvania,Medicare,2026-11-08
+P108713,Emily,Nixon,Female,1993-10-19,MN,Private,2026-11-11
+P108714,Barbara,Graham,f,1948-06-15,Kentucky,Medicare,"November 13, 2026"
+P108715,Tiffany,Walker,Female,2002-04-19,Texas,Private,17-Nov-2026
+P108723,Ashley,Lewis,Female,03-Oct-1992,South Carolina,Medicaid,2026-11-20
+P108728,Valerie,Kim,n/a,1994-09-20,California,Medicaid,2026/11/24
+P108730,Timothy,Cook,Male,1972-08-27,Texas,Private,"November 26, 2026"
+P108737,Melissa,WOLF,Female,1953-08-05,Indiana,MEDICARE,"Nov 27, 2026"
+P108741,LAUREN,Rodriguez,F,1985-09-12,Indiana,MEDICAID,2026/12/11
+P108749,Anthony,Guzman,Male,"October 7, 1972",california,Private,2026-12-12
